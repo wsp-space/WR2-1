@@ -16195,6 +16195,12 @@
 		(uuid "89893d4e-95b0-49ea-93d4-db6233c65703")
 	)
 	(junction
+		(at 467.36 92.71)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "89c1760b-043e-44f2-b77e-b520467c9733")
+	)
+	(junction
 		(at 45.72 95.25)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -18472,6 +18478,16 @@
 	)
 	(wire
 		(pts
+			(xy 467.36 93.98) (xy 471.17 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2dca5ef7-f17e-421c-8c47-d680cf7a1048")
+	)
+	(wire
+		(pts
 			(xy 402.59 285.75) (xy 405.13 285.75)
 		)
 		(stroke
@@ -18599,6 +18615,16 @@
 			(type default)
 		)
 		(uuid "33473908-5f62-4e2d-b3e9-a6907c4eb012")
+	)
+	(wire
+		(pts
+			(xy 471.17 90.17) (xy 467.36 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33acbc90-841a-47ed-b0c3-fcbfbf9650f9")
 	)
 	(wire
 		(pts
@@ -20359,6 +20385,16 @@
 			(type default)
 		)
 		(uuid "75bbd7e7-bda1-4f97-9093-6fc392535f86")
+	)
+	(wire
+		(pts
+			(xy 463.55 92.71) (xy 467.36 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75e35ea4-54b2-4c1a-b0d3-6f59b2c68e15")
 	)
 	(wire
 		(pts
@@ -22382,6 +22418,16 @@
 	)
 	(wire
 		(pts
+			(xy 467.36 92.71) (xy 467.36 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c120f2c3-555e-4571-9fc6-0ebd458d47c2")
+	)
+	(wire
+		(pts
 			(xy 317.5 254) (xy 317.5 283.21)
 		)
 		(stroke
@@ -22969,6 +23015,16 @@
 			(type default)
 		)
 		(uuid "d926092e-0cd2-4eef-8ce8-bd217eeb6611")
+	)
+	(wire
+		(pts
+			(xy 467.36 90.17) (xy 467.36 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9606075-9edf-4481-8d25-55548578098c")
 	)
 	(wire
 		(pts
@@ -52531,6 +52587,83 @@
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
 					(reference "#PWR0150")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 463.55 92.71 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f4832de0-76e3-48f8-b351-fa60a8c58b72")
+		(property "Reference" "#PWR0152"
+			(at 467.36 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+USB3V3A"
+			(at 462.026 96.52 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 463.55 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 463.55 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 463.55 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4280e486-8a45-481b-8c08-6fbbba35a654")
+		)
+		(instances
+			(project "WR2-1_PCB"
+				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
+					(reference "#PWR0152")
 					(unit 1)
 				)
 			)

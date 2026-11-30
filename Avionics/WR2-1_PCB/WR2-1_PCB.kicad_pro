@@ -725,7 +725,7 @@
         "uuid": "0cd90656-fc87-4255-9785-45f122d1f505"
       }
     ],
-    "used_designators": "#PWR134-136,#PWR151,C57-58,LS1,SW4",
+    "used_designators": "#PWR134-136,#PWR151-152,C57-58,LS1,SW4",
     "variants": []
   },
   "sheets": [
