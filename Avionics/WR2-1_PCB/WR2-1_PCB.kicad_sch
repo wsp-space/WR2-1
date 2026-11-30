@@ -28527,7 +28527,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "WSP_NKK:NKK_SS12SDP2_1x03_P2.54mm_Vertical"
 			(at 502.92 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -32097,7 +32097,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "WSP_NKK:NKK_SS12SDP2_1x03_P2.54mm_Vertical"
 			(at 156.21 372.11 0)
 			(hide yes)
 			(show_name no)
@@ -41941,7 +41941,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "WSP_NKK:NKK_SS12SDP2_1x03_P2.54mm_Vertical"
 			(at 156.21 351.79 0)
 			(hide yes)
 			(show_name no)
