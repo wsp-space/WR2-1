@@ -32087,7 +32087,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_SPDT"
+		(property "Value" "SS12SDP2"
 			(at 156.464 365.506 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32130,7 +32130,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "SS12SDP2"
 			(at 156.21 372.11 0)
 			(hide yes)
 			(show_name no)
@@ -32141,7 +32141,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "NKK Switches"
 			(at 156.21 372.11 0)
 			(hide yes)
 			(show_name no)
@@ -41931,7 +41931,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_SPDT"
+		(property "Value" "SS12SDP2"
 			(at 156.718 360.172 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41974,7 +41974,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "SS12SDP2"
 			(at 156.21 351.79 0)
 			(hide yes)
 			(show_name no)
@@ -41985,7 +41985,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "NKK Switches"
 			(at 156.21 351.79 0)
 			(hide yes)
 			(show_name no)
