@@ -16,3 +16,5 @@ _autosave-*
 \#auto_saved_files#
 fp-info-cache
 *-cache.lib
+.history/
+.history/

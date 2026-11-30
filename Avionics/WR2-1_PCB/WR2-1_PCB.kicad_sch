@@ -26512,7 +26512,7 @@
 				)
 			)
 		)
-		(property "Value" "LED_Small"
+		(property "Value" "Blue"
 			(at 471.1065 281.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27442,7 +27442,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 473.71 91.948 90)
 			(hide yes)
 			(show_name no)
@@ -27465,6 +27465,28 @@
 			)
 		)
 		(property "Description" "Ferrite bead, small symbol"
+			(at 473.71 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 473.71 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BLM18KG601SN1D"
 			(at 473.71 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -27590,7 +27612,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x02_Socket"
+		(property "Value" "S2B-XH-A-1"
 			(at 335.915 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32045,7 +32067,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_Power_1F"
+		(property "Value" "Conn_Power_4F"
 			(at 386.842 335.788 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32056,7 +32078,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_VH_B8PS-VH_1x08_P3.96mm_Horizontal"
 			(at 389.89 328.93 0)
 			(hide yes)
 			(show_name no)
@@ -32079,6 +32101,28 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x08, script generated"
+			(at 389.89 328.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "JST"
+			(at 389.89 328.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "B8PS-VH(LF)(SN)"
 			(at 389.89 328.93 0)
 			(hide yes)
 			(show_name no)
@@ -35248,7 +35292,7 @@
 				)
 			)
 		)
-		(property "Value" "LED_Small"
+		(property "Value" "Yellow-Green"
 			(at 542.2265 271.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37785,7 +37829,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_Power_1F"
+		(property "Value" "Conn_Power_3F"
 			(at 386.588 357.886 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37796,7 +37840,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_VH_B8PS-VH_1x08_P3.96mm_Horizontal"
 			(at 389.89 349.25 0)
 			(hide yes)
 			(show_name no)
@@ -37819,6 +37863,28 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x08, script generated"
+			(at 389.89 349.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "JST"
+			(at 389.89 349.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "B8PS-VH(LF)(SN)"
 			(at 389.89 349.25 0)
 			(hide yes)
 			(show_name no)
@@ -41168,7 +41234,7 @@
 				)
 			)
 		)
-		(property "Value" "LED_Small"
+		(property "Value" "Red"
 			(at 471.1065 271.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42259,7 +42325,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_VH_B8PS-VH_1x08_P3.96mm_Horizontal"
 			(at 389.89 389.89 0)
 			(hide yes)
 			(show_name no)
@@ -42282,6 +42348,28 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x08, script generated"
+			(at 389.89 389.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "JST"
+			(at 389.89 389.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "B8PS-VH(LF)(SN)"
 			(at 389.89 389.89 0)
 			(hide yes)
 			(show_name no)
@@ -45764,7 +45852,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x03_Socket"
+		(property "Value" "S3B-XH-A-1"
 			(at 335.915 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47130,7 +47218,7 @@
 				)
 			)
 		)
-		(property "MPN" " RC0805FR-073K3L"
+		(property "MPN" "RC0805FR-073K3L"
 			(at 450.85 275.59 90)
 			(hide yes)
 			(show_name no)
@@ -49258,7 +49346,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_Power_1F"
+		(property "Value" "Conn_Power_2F"
 			(at 386.842 377.444 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49269,7 +49357,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_VH_B8PS-VH_1x08_P3.96mm_Horizontal"
 			(at 389.89 369.57 0)
 			(hide yes)
 			(show_name no)
@@ -49292,6 +49380,28 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x08, script generated"
+			(at 389.89 369.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "JST"
+			(at 389.89 369.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "B8PS-VH(LF)(SN)"
 			(at 389.89 369.57 0)
 			(hide yes)
 			(show_name no)
@@ -50369,7 +50479,7 @@
 				)
 			)
 		)
-		(property "Value" "LED_Small"
+		(property "Value" "Yellow"
 			(at 542.2265 281.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50820,7 +50930,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x02_Socket"
+		(property "Value" "XT30PW-M"
 			(at 26.035 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51573,7 +51683,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x03_Socket"
+		(property "Value" "S3B-XH-A-1"
 			(at 335.915 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52465,7 +52575,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 473.71 95.758 90)
 			(hide yes)
 			(show_name no)
@@ -52488,6 +52598,28 @@
 			)
 		)
 		(property "Description" "Ferrite bead, small symbol"
+			(at 473.71 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 473.71 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BLM18KG601SN1D"
 			(at 473.71 93.98 0)
 			(hide yes)
 			(show_name no)
