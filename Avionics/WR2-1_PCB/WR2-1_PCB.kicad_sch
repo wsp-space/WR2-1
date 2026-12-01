@@ -26618,7 +26618,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "01371a4f-9287-47a1-a4b4-8530c626b65c")
-		(property "Reference" "C58"
+		(property "Reference" "C125"
 			(at 529.59 37.846 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26715,7 +26715,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C58")
+					(reference "C125")
 					(unit 1)
 				)
 			)
@@ -27043,7 +27043,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "03e1cf6f-b46d-4055-b08b-899ca94cfe39")
-		(property "Reference" "IC3"
+		(property "Reference" "IC403"
 			(at 67.31 204.47 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27215,7 +27215,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "IC3")
+					(reference "IC403")
 					(unit 1)
 				)
 			)
@@ -27233,7 +27233,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "049e70bc-78ba-4ecc-9c67-22682ee75e9e")
-		(property "Reference" "IC5"
+		(property "Reference" "IC405"
 			(at 129.54 204.47 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27405,7 +27405,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "IC5")
+					(reference "IC405")
 					(unit 1)
 				)
 			)
@@ -27423,7 +27423,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "04fb5845-18f9-4307-bc95-fbf47368f008")
-		(property "Reference" "C14"
+		(property "Reference" "C210"
 			(at 362.458 49.784 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27518,7 +27518,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C14")
+					(reference "C210")
 					(unit 1)
 				)
 			)
@@ -27536,7 +27536,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "052b7df2-9ee7-4db1-9965-dcbbeeb2363f")
-		(property "Reference" "U7"
+		(property "Reference" "U404"
 			(at 134.2233 262.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27689,7 +27689,85 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "U7")
+					(reference "U404")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VDD")
+		(at 570.23 223.52 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "062c79c6-a059-4b1d-add9-0c70cc088a9f")
+		(property "Reference" "#PWR0175"
+			(at 570.23 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VDDUSB"
+			(at 565.73 223.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 570.23 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 570.23 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VDD\""
+			(at 48.26 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "02692f54-66e1-4e3c-a368-62ef69b089a6")
+		)
+		(instances
+			(project "WR2-1_PCB"
+				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
+					(reference "#PWR0175")
 					(unit 1)
 				)
 			)
@@ -27706,7 +27784,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "065402e0-8d2b-43ff-b8d0-57aed4f07d01")
-		(property "Reference" "R33"
+		(property "Reference" "R413"
 			(at 135.382 321.056 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27803,7 +27881,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "R33")
+					(reference "R413")
 					(unit 1)
 				)
 			)
@@ -27822,7 +27900,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "065e8752-f952-4e8c-9429-fc2af3b906c2")
-		(property "Reference" "C53"
+		(property "Reference" "C421"
 			(at 440.6963 201.93 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27917,7 +27995,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C53")
+					(reference "C421")
 					(unit 1)
 				)
 			)
@@ -27935,7 +28013,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "06c7ca6e-6071-4cc7-a635-d9f3239caf30")
-		(property "Reference" "R2"
+		(property "Reference" "R201"
 			(at 353.06 137.16 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28030,7 +28108,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "R2")
+					(reference "R201")
 					(unit 1)
 				)
 			)
@@ -28048,7 +28126,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "06d73cd8-015e-40e7-98d0-d90615e81c5c")
-		(property "Reference" "C54"
+		(property "Reference" "C422"
 			(at 151.13 311.658 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28145,7 +28223,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C54")
+					(reference "C422")
 					(unit 1)
 				)
 			)
@@ -28163,7 +28241,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "07536118-ae53-4442-9267-3e21dc8752fb")
-		(property "Reference" "D2"
+		(property "Reference" "D401"
 			(at 471.1065 271.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28269,7 +28347,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "D2")
+					(reference "D401")
 					(unit 1)
 				)
 			)
@@ -28366,7 +28444,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0875ea83-eb52-4e0c-839e-0655cea7041b")
-		(property "Reference" "C66"
+		(property "Reference" "C121"
 			(at 439.42 319.532 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28463,7 +28541,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C66")
+					(reference "C121")
 					(unit 1)
 				)
 			)
@@ -28481,7 +28559,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "087e0925-3fa8-4bd6-abc9-97d8d4c291cb")
-		(property "Reference" "C32"
+		(property "Reference" "C212"
 			(at 345.186 220.98 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28578,7 +28656,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C32")
+					(reference "C212")
 					(unit 1)
 				)
 			)
@@ -28674,7 +28752,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "08d86fbc-cfa2-40ca-8f0f-99689442f3ad")
-		(property "Reference" "C9"
+		(property "Reference" "C207"
 			(at 43.18 81.28 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28769,7 +28847,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C9")
+					(reference "C207")
 					(unit 1)
 				)
 			)
@@ -28787,7 +28865,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0980a12f-3fc4-463d-a398-110c810c0799")
-		(property "Reference" "H4"
+		(property "Reference" "H104"
 			(at 519.43 312.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28856,7 +28934,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "H4")
+					(reference "H104")
 					(unit 1)
 				)
 			)
@@ -28952,7 +29030,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0bd85ce9-8f69-4703-b9fa-654ac95be3d9")
-		(property "Reference" "R11"
+		(property "Reference" "R106"
 			(at 144.78 57.1499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29049,7 +29127,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "R11")
+					(reference "R106")
 					(unit 1)
 				)
 			)
@@ -29145,7 +29223,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0d426320-5b27-4c38-9f85-8e781dad3542")
-		(property "Reference" "J15"
+		(property "Reference" "J303"
 			(at 575.31 340.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29245,7 +29323,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "J15")
+					(reference "J303")
 					(unit 1)
 				)
 			)
@@ -29341,7 +29419,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "106bb6d4-122a-4316-90b7-03c6c04e4cec")
-		(property "Reference" "FB1"
+		(property "Reference" "FB401"
 			(at 483.87 87.884 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29436,7 +29514,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "FB1")
+					(reference "FB401")
 					(unit 1)
 				)
 			)
@@ -29532,7 +29610,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "112f649f-2cc2-405c-a13f-efdc525c68c1")
-		(property "Reference" "J2"
+		(property "Reference" "J201"
 			(at 335.915 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29627,7 +29705,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "J2")
+					(reference "J201")
 					(unit 1)
 				)
 			)
@@ -29723,7 +29801,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "11acdafc-4ba2-4391-b7b2-1ce1ffddd921")
-		(property "Reference" "C24"
+		(property "Reference" "C106"
 			(at 160.528 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29820,7 +29898,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C24")
+					(reference "C106")
 					(unit 1)
 				)
 			)
@@ -29838,7 +29916,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "12add685-5b6e-4495-a783-ecc53eee3178")
-		(property "Reference" "C16"
+		(property "Reference" "C112"
 			(at 155.956 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29935,7 +30013,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C16")
+					(reference "C112")
 					(unit 1)
 				)
 			)
@@ -30031,7 +30109,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "14306a75-f82b-49e3-92a6-21ba1a173492")
-		(property "Reference" "R35"
+		(property "Reference" "R108"
 			(at 44.45 36.8299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30128,7 +30206,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "R35")
+					(reference "R108")
 					(unit 1)
 				)
 			)
@@ -30368,6 +30446,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:VDD")
+		(at 570.23 193.04 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "198ea081-f8d4-46eb-bb2a-29b5adab292b")
+		(property "Reference" "#PWR0167"
+			(at 570.23 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VDDUSB"
+			(at 565.73 193.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 570.23 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 570.23 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VDD\""
+			(at 48.26 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "244e33f5-9e9a-44de-90d9-c9184be783bb")
+		)
+		(instances
+			(project "WR2-1_PCB"
+				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
+					(reference "#PWR0167")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_name "C_Small_7")
 		(lib_id "Device:C_Small")
 		(at 425.45 314.96 0)
@@ -30379,7 +30535,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1b36a2ed-32e0-4dab-8f05-74692e1754c3")
-		(property "Reference" "C62"
+		(property "Reference" "C215"
 			(at 424.18 319.532 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30476,7 +30632,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C62")
+					(reference "C215")
 					(unit 1)
 				)
 			)
@@ -30562,6 +30718,7 @@
 	(symbol
 		(lib_id "Switch:SW_SPDT")
 		(at 502.92 49.53 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -30570,8 +30727,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1bfd9f53-6853-4b8e-902d-30370f34869e")
-		(property "Reference" "SW4"
-			(at 503.428 55.372 0)
+		(property "Reference" "SW102"
+			(at 502.412 55.372 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30581,7 +30738,7 @@
 			)
 		)
 		(property "Value" "SS12SDP2"
-			(at 503.428 57.912 0)
+			(at 502.412 57.912 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30668,7 +30825,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "SW4")
+					(reference "SW102")
 					(unit 1)
 				)
 			)
@@ -30842,7 +30999,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1e7ee410-abaf-4126-93f2-f7c67e024a18")
-		(property "Reference" "R32"
+		(property "Reference" "R412"
 			(at 468.63 182.88 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30937,7 +31094,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "R32")
+					(reference "R412")
 					(unit 1)
 				)
 			)
@@ -30954,7 +31111,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1fd25ba3-e534-413c-b564-db3075ad16b7")
-		(property "Reference" "J13"
+		(property "Reference" "J403"
 			(at 506.73 350.52 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31087,7 +31244,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "J13")
+					(reference "J403")
 					(unit 1)
 				)
 			)
@@ -31105,7 +31262,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "213a086e-e9d9-43d7-8b16-f97937d1beea")
-		(property "Reference" "C28"
+		(property "Reference" "C118"
 			(at 151.384 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31202,7 +31359,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C28")
+					(reference "C118")
 					(unit 1)
 				)
 			)
@@ -31298,7 +31455,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "22934268-fcdb-44b9-8743-040159748922")
-		(property "Reference" "C20"
+		(property "Reference" "C102"
 			(at 94.234 63.246 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31395,7 +31552,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C20")
+					(reference "C102")
 					(unit 1)
 				)
 			)
@@ -31479,6 +31636,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 570.23 180.34 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "27011298-b956-4a39-b119-9f151fff84b8")
+		(property "Reference" "#PWR0162"
+			(at 570.23 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 565.73 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 570.23 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 570.23 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 53.34 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2b899486-fb47-4f06-9ee0-b3e5e71af679")
+		)
+		(instances
+			(project "WR2-1_PCB"
+				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
+					(reference "#PWR0162")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_name "C_Small_7")
 		(lib_id "Device:C_Small")
 		(at 347.98 229.87 270)
@@ -31490,7 +31725,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "271732c8-9560-4b8e-b946-d12463a4e07f")
-		(property "Reference" "C33"
+		(property "Reference" "C213"
 			(at 345.44 233.6862 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31587,7 +31822,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C33")
+					(reference "C213")
 					(unit 1)
 				)
 			)
@@ -31605,7 +31840,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "27997c92-4b78-4747-abe8-a72f7e3c5985")
-		(property "Reference" "R14"
+		(property "Reference" "R205"
 			(at 340.36 137.16 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31700,7 +31935,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "R14")
+					(reference "R205")
 					(unit 1)
 				)
 			)
@@ -31796,7 +32031,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2ea90dc1-d281-49a9-970e-8eb2c204bbda")
-		(property "Reference" "IC2"
+		(property "Reference" "IC402"
 			(at 127 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31968,7 +32203,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "IC2")
+					(reference "IC402")
 					(unit 1)
 				)
 			)
@@ -31986,7 +32221,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2eaae39c-9467-4415-8c2f-c5dd7eac3646")
-		(property "Reference" "H7"
+		(property "Reference" "H203"
 			(at 532.13 307.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32055,7 +32290,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "H7")
+					(reference "H203")
 					(unit 1)
 				)
 			)
@@ -32072,7 +32307,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2fc08188-c11d-457b-ad3f-68ce3d285fb5")
-		(property "Reference" "R34"
+		(property "Reference" "R414"
 			(at 149.098 321.056 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32169,7 +32404,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "R34")
+					(reference "R414")
 					(unit 1)
 				)
 			)
@@ -32265,7 +32500,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "304a8a9b-00f5-4011-857e-3032e1d2eaf4")
-		(property "Reference" "C10"
+		(property "Reference" "C108"
 			(at 84.328 108.458 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32362,7 +32597,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C10")
+					(reference "C108")
 					(unit 1)
 				)
 			)
@@ -32519,6 +32754,84 @@
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
 					(reference "#PWR045")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 570.23 226.06 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "31d20d15-36dc-4325-8d16-10b53b047a63")
+		(property "Reference" "#PWR0176"
+			(at 570.23 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 565.73 226.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 570.23 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 570.23 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 53.34 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "760fc42f-07f7-46ae-b118-6714f0ffaf57")
+		)
+		(instances
+			(project "WR2-1_PCB"
+				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
+					(reference "#PWR0176")
 					(unit 1)
 				)
 			)
@@ -32770,7 +33083,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3567b9db-8267-468c-a9ad-fb992ee935e7")
-		(property "Reference" "C40"
+		(property "Reference" "C408"
 			(at 496.316 100.076 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32867,7 +33180,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C40")
+					(reference "C408")
 					(unit 1)
 				)
 			)
@@ -33119,7 +33432,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "373546ba-d3af-4d34-afc1-e36dda43c424")
-		(property "Reference" "C35"
+		(property "Reference" "C403"
 			(at 42.926 140.208 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33216,7 +33529,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C35")
+					(reference "C403")
 					(unit 1)
 				)
 			)
@@ -33234,7 +33547,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "37795586-6cf2-4dee-8b89-017228a769f0")
-		(property "Reference" "C42"
+		(property "Reference" "C410"
 			(at 491.744 100.076 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33331,7 +33644,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C42")
+					(reference "C410")
 					(unit 1)
 				)
 			)
@@ -33350,7 +33663,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "37e8f40b-df2f-4661-be23-1d4a8f684247")
-		(property "Reference" "C31"
+		(property "Reference" "C211"
 			(at 330.2 144.7735 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33447,7 +33760,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C31")
+					(reference "C211")
 					(unit 1)
 				)
 			)
@@ -33542,7 +33855,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "385908c6-5908-4ac0-9546-0c38d81bebad")
-		(property "Reference" "H8"
+		(property "Reference" "H204"
 			(at 532.13 312.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33611,7 +33924,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "H8")
+					(reference "H204")
 					(unit 1)
 				)
 			)
@@ -33629,7 +33942,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "386c5dff-4bc7-4e5d-b6e9-0935a5166b3b")
-		(property "Reference" "H2"
+		(property "Reference" "H102"
 			(at 519.43 302.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33698,7 +34011,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "H2")
+					(reference "H102")
 					(unit 1)
 				)
 			)
@@ -33716,7 +34029,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "38acd865-771f-48d3-82c1-83841ea4d0cb")
-		(property "Reference" "C61"
+		(property "Reference" "C214"
 			(at 420.37 319.532 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33813,7 +34126,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C61")
+					(reference "C214")
 					(unit 1)
 				)
 			)
@@ -33910,7 +34223,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3ba27bea-346b-4a81-9dc2-f5c55500ba04")
-		(property "Reference" "J7"
+		(property "Reference" "J205"
 			(at 381.635 237.49 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34032,7 +34345,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "J7")
+					(reference "J205")
 					(unit 1)
 				)
 			)
@@ -34128,7 +34441,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3ca98ac4-58a0-40ca-a3a8-dd94a47f3182")
-		(property "Reference" "H10"
+		(property "Reference" "H302"
 			(at 544.83 302.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34197,7 +34510,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "H10")
+					(reference "H302")
 					(unit 1)
 				)
 			)
@@ -34291,7 +34604,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3d50330c-96d4-4370-96b1-b6d6d9b73650")
-		(property "Reference" "C19"
+		(property "Reference" "C101"
 			(at 84.328 75.438 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34388,7 +34701,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C19")
+					(reference "C101")
 					(unit 1)
 				)
 			)
@@ -34405,7 +34718,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3e84b3b2-f7e6-48c4-bd93-5e1a18d34ac6")
-		(property "Reference" "C8"
+		(property "Reference" "C206"
 			(at 32.258 110.236 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34500,7 +34813,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C8")
+					(reference "C206")
 					(unit 1)
 				)
 			)
@@ -34518,7 +34831,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3f050a30-5959-43bc-9c1c-ae5f9915be7e")
-		(property "Reference" "C45"
+		(property "Reference" "C413"
 			(at 569.976 97.028 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34615,7 +34928,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C45")
+					(reference "C413")
 					(unit 1)
 				)
 			)
@@ -34633,7 +34946,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3f42ad17-e10f-4aa2-ba88-fe0f769b9b93")
-		(property "Reference" "C44"
+		(property "Reference" "C412"
 			(at 566.166 97.028 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34730,7 +35043,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C44")
+					(reference "C412")
 					(unit 1)
 				)
 			)
@@ -34748,7 +35061,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3fe884ce-82fa-416f-b12c-826d3503fcfe")
-		(property "Reference" "J9"
+		(property "Reference" "J402"
 			(at 384.302 335.788 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34863,7 +35176,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "J9")
+					(reference "J402")
 					(unit 1)
 				)
 			)
@@ -34880,7 +35193,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3fea51c7-89f3-4b0e-b09d-699a10765cc8")
-		(property "Reference" "SW2"
+		(property "Reference" "SW401"
 			(at 156.464 362.966 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34978,7 +35291,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "SW2")
+					(reference "SW401")
 					(unit 1)
 				)
 			)
@@ -35308,7 +35621,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "42db9a40-7528-4e96-858c-60b209392c9c")
-		(property "Reference" "R3"
+		(property "Reference" "R202"
 			(at 213.36 151.1299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35405,7 +35718,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "R3")
+					(reference "R202")
 					(unit 1)
 				)
 			)
@@ -35422,7 +35735,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "42ff6c72-832a-409c-ad4a-140db4a5d849")
-		(property "Reference" "R19"
+		(property "Reference" "R210"
 			(at 336.804 231.648 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35519,7 +35832,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "R19")
+					(reference "R210")
 					(unit 1)
 				)
 			)
@@ -35760,6 +36073,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3.3V")
+		(at 570.23 208.28 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "44a4bc1d-2acc-4afe-bd04-74816db3f003")
+		(property "Reference" "#PWR0169"
+			(at 570.23 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 565.73 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 570.23 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 570.23 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 317.5 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5e0055a2-83d7-48e5-8618-307a432778a9")
+		)
+		(instances
+			(project "WR2-1_PCB"
+				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
+					(reference "#PWR0169")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 140.97 149.86 0)
 		(unit 1)
@@ -35926,7 +36317,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "468504dd-464a-4076-9550-90bca54cc7d6")
-		(property "Reference" "U5"
+		(property "Reference" "U403"
 			(at 448.564 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36038,7 +36429,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "U5")
+					(reference "U403")
 					(unit 1)
 				)
 			)
@@ -36056,7 +36447,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "46cae794-5ce5-442d-a67b-79a6881cddfa")
-		(property "Reference" "Q1"
+		(property "Reference" "Q101"
 			(at 41.91 52.07 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36170,7 +36561,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "Q1")
+					(reference "Q101")
 					(unit 1)
 				)
 			)
@@ -36188,7 +36579,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "47d597c6-76bb-4b80-9bea-87d445489be4")
-		(property "Reference" "SW1"
+		(property "Reference" "SW101"
 			(at 50.8 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36286,7 +36677,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "SW1")
+					(reference "SW101")
 					(unit 1)
 				)
 			)
@@ -36380,7 +36771,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "48f4449e-a983-42c4-97db-9469549a584b")
-		(property "Reference" "R16"
+		(property "Reference" "R207"
 			(at 325.374 231.648 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36477,7 +36868,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "R16")
+					(reference "R207")
 					(unit 1)
 				)
 			)
@@ -36650,7 +37041,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "49875969-7003-4f02-9912-8e3059ea5657")
-		(property "Reference" "LS1"
+		(property "Reference" "LS101"
 			(at 542.29 53.0196 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36747,7 +37138,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "LS1")
+					(reference "LS101")
 					(unit 1)
 				)
 			)
@@ -37076,7 +37467,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4c3086c7-456f-4b95-a49e-14128460cd4b")
-		(property "Reference" "R26"
+		(property "Reference" "R408"
 			(at 450.85 273.05 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37171,7 +37562,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "R26")
+					(reference "R408")
 					(unit 1)
 				)
 			)
@@ -37189,7 +37580,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4ca64afe-67e9-4d3f-8336-589b275ba070")
-		(property "Reference" "C50"
+		(property "Reference" "C418"
 			(at 506.476 104.394 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37286,7 +37677,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C50")
+					(reference "C418")
 					(unit 1)
 				)
 			)
@@ -37303,7 +37694,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4ca9bf2c-782c-425a-a2c0-482645f6d272")
-		(property "Reference" "R15"
+		(property "Reference" "R206"
 			(at 321.564 231.648 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37400,7 +37791,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "R15")
+					(reference "R206")
 					(unit 1)
 				)
 			)
@@ -37418,7 +37809,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4cf4e643-6b34-4af5-b64a-77c0963328ce")
-		(property "Reference" "C43"
+		(property "Reference" "C411"
 			(at 562.356 97.028 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37515,7 +37906,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C43")
+					(reference "C411")
 					(unit 1)
 				)
 			)
@@ -37610,7 +38001,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4d8f0408-c1c5-4c93-ac58-e9ee9c7b49bb")
-		(property "Reference" "U9"
+		(property "Reference" "U101"
 			(at 113.03 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37717,7 +38108,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "U9")
+					(reference "U101")
 					(unit 1)
 				)
 			)
@@ -37735,7 +38126,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4dc503e0-09ec-46c4-a793-b9bbdc43fb58")
-		(property "Reference" "C67"
+		(property "Reference" "C424"
 			(at 405.13 319.532 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37832,7 +38223,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C67")
+					(reference "C424")
 					(unit 1)
 				)
 			)
@@ -37928,7 +38319,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4ef1cacc-cc38-443f-961c-b1b53c331b4a")
-		(property "Reference" "C17"
+		(property "Reference" "C109"
 			(at 94.234 96.266 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38025,7 +38416,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C17")
+					(reference "C109")
 					(unit 1)
 				)
 			)
@@ -38121,7 +38512,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "500994d2-818f-42b7-8fba-7b9124234a63")
-		(property "Reference" "R18"
+		(property "Reference" "R209"
 			(at 332.994 231.648 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38218,7 +38609,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "R18")
+					(reference "R209")
 					(unit 1)
 				)
 			)
@@ -38236,7 +38627,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "504f64ef-b591-4b4a-9b32-c6d12c12ef6d")
-		(property "Reference" "D3"
+		(property "Reference" "D201"
 			(at 542.2265 261.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38342,7 +38733,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "D3")
+					(reference "D201")
 					(unit 1)
 				)
 			)
@@ -38438,7 +38829,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "51f8f455-7e82-44c8-b5d0-8f926b647ad9")
-		(property "Reference" "H13"
+		(property "Reference" "H401"
 			(at 557.53 297.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38507,7 +38898,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "H13")
+					(reference "H401")
 					(unit 1)
 				)
 			)
@@ -38604,7 +38995,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "52df3b77-9fb8-42b9-a500-1ae085c24b4a")
-		(property "Reference" "C38"
+		(property "Reference" "C406"
 			(at 219.71 363.2262 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38701,7 +39092,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C38")
+					(reference "C406")
 					(unit 1)
 				)
 			)
@@ -38719,7 +39110,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5377ec88-6ab3-4872-b433-56bd1c2cca17")
-		(property "Reference" "U11"
+		(property "Reference" "U405"
 			(at 64.77 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38817,7 +39208,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "U11")
+					(reference "U405")
 					(unit 1)
 				)
 			)
@@ -38835,7 +39226,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "53cdba2c-c516-4bf2-a17e-15a0f2201844")
-		(property "Reference" "C22"
+		(property "Reference" "C104"
 			(at 151.384 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38932,7 +39323,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C22")
+					(reference "C104")
 					(unit 1)
 				)
 			)
@@ -38950,7 +39341,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "541d4837-01cb-4045-a238-9a4da833878e")
-		(property "Reference" "C30"
+		(property "Reference" "C120"
 			(at 160.528 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39047,7 +39438,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C30")
+					(reference "C120")
 					(unit 1)
 				)
 			)
@@ -39299,7 +39690,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "556063e9-1d4b-4876-9bb1-231fac65ace1")
-		(property "Reference" "C55"
+		(property "Reference" "C423"
 			(at 164.592 312.166 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39396,7 +39787,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C55")
+					(reference "C423")
 					(unit 1)
 				)
 			)
@@ -39491,7 +39882,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "571c3b49-2e2c-4d4a-81ad-98d8ddb78ff7")
-		(property "Reference" "R12"
+		(property "Reference" "R402"
 			(at 26.924 362.458 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39588,7 +39979,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "R12")
+					(reference "R402")
 					(unit 1)
 				)
 			)
@@ -39606,7 +39997,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "58bf7f99-0dd3-4c54-ae8b-3a772d7b8f65")
-		(property "Reference" "H5"
+		(property "Reference" "H201"
 			(at 532.13 297.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39675,7 +40066,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "H5")
+					(reference "H201")
 					(unit 1)
 				)
 			)
@@ -39692,7 +40083,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5a37100b-5809-4092-b9a4-0e657728b451")
-		(property "Reference" "R10"
+		(property "Reference" "R105"
 			(at 136.906 49.022 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39789,7 +40180,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "R10")
+					(reference "R105")
 					(unit 1)
 				)
 			)
@@ -39807,7 +40198,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5a5cea3d-9101-4109-88f1-46dbdbc723c3")
-		(property "Reference" "U1"
+		(property "Reference" "U401"
 			(at 73.2633 344.17 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39988,7 +40379,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "U1")
+					(reference "U401")
 					(unit 1)
 				)
 			)
@@ -40006,7 +40397,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5af2eb27-eb5e-44f0-bf80-1866bd225a84")
-		(property "Reference" "C56"
+		(property "Reference" "C123"
 			(at 73.406 50.292 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40103,7 +40494,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C56")
+					(reference "C123")
 					(unit 1)
 				)
 			)
@@ -40121,7 +40512,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5bcdf725-3fad-45de-a001-095b39374b27")
-		(property "Reference" "R30"
+		(property "Reference" "R410"
 			(at 459.74 157.4799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40218,7 +40609,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "R30")
+					(reference "R410")
 					(unit 1)
 				)
 			)
@@ -40314,7 +40705,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5d83b14c-9ec5-4f18-b413-9a5a82d1d1e9")
-		(property "Reference" "H16"
+		(property "Reference" "H404"
 			(at 557.53 312.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40383,7 +40774,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "H16")
+					(reference "H404")
 					(unit 1)
 				)
 			)
@@ -40479,7 +40870,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5f32c478-b95c-4e2f-a50c-9bc90b94aeb2")
-		(property "Reference" "C64"
+		(property "Reference" "C107"
 			(at 431.8 319.532 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40576,7 +40967,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C64")
+					(reference "C107")
 					(unit 1)
 				)
 			)
@@ -40594,7 +40985,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5f3f98ad-3a33-4f4c-a12f-385d2d227b64")
-		(property "Reference" "C68"
+		(property "Reference" "C425"
 			(at 401.32 319.532 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40691,7 +41082,85 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C68")
+					(reference "C425")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 570.23 177.8 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5fa7ca4f-f2f7-48d9-b625-114e638aa578")
+		(property "Reference" "#PWR0161"
+			(at 570.23 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 565.73 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 570.23 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 570.23 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 317.5 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9c8cf299-6530-4ad0-b5e6-884adac2c02c")
+		)
+		(instances
+			(project "WR2-1_PCB"
+				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
+					(reference "#PWR0161")
 					(unit 1)
 				)
 			)
@@ -40708,7 +41177,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6005e259-eeb0-47fb-9a41-71b53922e179")
-		(property "Reference" "R8"
+		(property "Reference" "R101"
 			(at 136.906 79.502 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40805,7 +41274,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "R8")
+					(reference "R101")
 					(unit 1)
 				)
 			)
@@ -40823,7 +41292,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "606560f9-d106-4ca9-abdb-6b977c1aab29")
-		(property "Reference" "H14"
+		(property "Reference" "H402"
 			(at 557.53 302.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40892,7 +41361,84 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "H14")
+					(reference "H402")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 570.23 182.88 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "60767d07-54d1-41c7-b4df-573a9fac5db2")
+		(property "Reference" "#PWR0163"
+			(at 570.23 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 565.73 182.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 570.23 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 570.23 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 490.22 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "04e24ced-3382-40a6-b256-4ce3568d2a98")
+		)
+		(instances
+			(project "WR2-1_PCB"
+				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
+					(reference "#PWR0163")
 					(unit 1)
 				)
 			)
@@ -40910,7 +41456,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "613c43cd-6d48-459e-add6-2796a33ac127")
-		(property "Reference" "C26"
+		(property "Reference" "C116"
 			(at 94.234 32.766 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41007,7 +41553,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C26")
+					(reference "C116")
 					(unit 1)
 				)
 			)
@@ -41025,7 +41571,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "61578cc3-3aeb-49bc-949a-7eb34651ae62")
-		(property "Reference" "C41"
+		(property "Reference" "C409"
 			(at 500.126 99.822 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41122,7 +41668,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C41")
+					(reference "C409")
 					(unit 1)
 				)
 			)
@@ -41296,7 +41842,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "646aa4c2-5bf7-4075-95f0-a8be67edd7e6")
-		(property "Reference" "J10"
+		(property "Reference" "J302"
 			(at 384.048 357.886 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41411,7 +41957,85 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "J10")
+					(reference "J302")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+6V")
+		(at 570.23 187.96 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "656531e5-db57-4ca4-a82f-16940ab2e167")
+		(property "Reference" "#PWR0165"
+			(at 570.23 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+6V"
+			(at 565.73 187.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 570.23 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 570.23 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+6V\""
+			(at 356.87 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5a6157cd-f48f-4fe4-a0fb-29ca0bac52bd")
+		)
+		(instances
+			(project "WR2-1_PCB"
+				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
+					(reference "#PWR0165")
 					(unit 1)
 				)
 			)
@@ -41429,7 +42053,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "667f68f8-bae3-48e1-a039-8b1bf2ee61bc")
-		(property "Reference" "R9"
+		(property "Reference" "R102"
 			(at 144.78 87.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41526,7 +42150,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "R9")
+					(reference "R102")
 					(unit 1)
 				)
 			)
@@ -41777,7 +42401,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "68a8cc4c-0152-4520-85bb-481c34c8c975")
-		(property "Reference" "Q2"
+		(property "Reference" "Q102"
 			(at 60.96 41.91 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41891,7 +42515,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "Q2")
+					(reference "Q102")
 					(unit 1)
 				)
 			)
@@ -42142,7 +42766,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6b94f095-87c9-4f5e-bfcc-1c11c160b16b")
-		(property "Reference" "C52"
+		(property "Reference" "C420"
 			(at 489.966 147.828 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42237,7 +42861,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C52")
+					(reference "C420")
 					(unit 1)
 				)
 			)
@@ -42410,7 +43034,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6ddc3452-9b93-4d25-8484-c2b25131fb5a")
-		(property "Reference" "C11"
+		(property "Reference" "C110"
 			(at 130.302 103.124 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42507,7 +43131,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C11")
+					(reference "C110")
 					(unit 1)
 				)
 			)
@@ -42759,7 +43383,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7175be53-5ae4-414a-b578-5d716901ea3c")
-		(property "Reference" "C39"
+		(property "Reference" "C407"
 			(at 486.156 100.076 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42856,7 +43480,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C39")
+					(reference "C407")
 					(unit 1)
 				)
 			)
@@ -42952,7 +43576,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "72002f4e-306f-46a7-923a-897562a10387")
-		(property "Reference" "C5"
+		(property "Reference" "C203"
 			(at 27.94 87.63 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43047,7 +43671,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C5")
+					(reference "C203")
 					(unit 1)
 				)
 			)
@@ -43065,7 +43689,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7205c6b7-4aaa-47f2-b613-e0f72275ebd3")
-		(property "Reference" "H6"
+		(property "Reference" "H202"
 			(at 532.13 302.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43134,7 +43758,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "H6")
+					(reference "H202")
 					(unit 1)
 				)
 			)
@@ -43307,7 +43931,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "75c6f0ba-7a12-4088-8b25-44523c79324c")
-		(property "Reference" "C1"
+		(property "Reference" "C401"
 			(at 52.578 341.884 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43404,7 +44028,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C1")
+					(reference "C401")
 					(unit 1)
 				)
 			)
@@ -43421,7 +44045,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "778d6f27-292d-4993-a03f-2655b1e42d23")
-		(property "Reference" "R20"
+		(property "Reference" "R211"
 			(at 317.754 231.648 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43518,7 +44142,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "R20")
+					(reference "R211")
 					(unit 1)
 				)
 			)
@@ -43535,7 +44159,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "77e4f66d-d86c-4024-9679-edd9eead3b0d")
-		(property "Reference" "C27"
+		(property "Reference" "C117"
 			(at 130.302 39.624 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43632,7 +44256,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C27")
+					(reference "C117")
 					(unit 1)
 				)
 			)
@@ -43728,7 +44352,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7d2717f1-f50a-40bd-9a12-33fb94615694")
-		(property "Reference" "C6"
+		(property "Reference" "C204"
 			(at 27.94 91.44 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43823,7 +44447,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C6")
+					(reference "C204")
 					(unit 1)
 				)
 			)
@@ -43841,7 +44465,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7d35a8dc-410d-420e-bdf1-9d83f21180c3")
-		(property "Reference" "C60"
+		(property "Reference" "C302"
 			(at 416.814 319.532 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43938,7 +44562,85 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C60")
+					(reference "C302")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 570.23 210.82 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7d95db83-c566-4f71-8ac8-b881fc2688ad")
+		(property "Reference" "#PWR0170"
+			(at 570.23 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 565.73 210.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 570.23 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 570.23 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 53.34 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0a052d48-92e3-4b43-ae36-2e401993be2f")
+		)
+		(instances
+			(project "WR2-1_PCB"
+				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
+					(reference "#PWR0170")
 					(unit 1)
 				)
 			)
@@ -44110,7 +44812,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7f80f5d5-e9c8-4fba-8786-861672a826c3")
-		(property "Reference" "C12"
+		(property "Reference" "C208"
 			(at 232.41 101.6062 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44207,7 +44909,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C12")
+					(reference "C208")
 					(unit 1)
 				)
 			)
@@ -44538,7 +45240,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "82f074d9-2712-483f-985c-911901ea6de1")
-		(property "Reference" "J5"
+		(property "Reference" "J204"
 			(at 228.6 238.7599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44671,7 +45373,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "J5")
+					(reference "J204")
 					(unit 1)
 				)
 			)
@@ -44689,7 +45391,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "82f3c2cc-d5b1-487e-bc98-ebc5b9387497")
-		(property "Reference" "J8"
+		(property "Reference" "J401"
 			(at 412.75 21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44829,7 +45531,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "J8")
+					(reference "J401")
 					(unit 1)
 				)
 			)
@@ -44847,7 +45549,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "83c901f8-6375-4d3c-92b5-67a2d7abf590")
-		(property "Reference" "R29"
+		(property "Reference" "R409"
 			(at 450.85 157.4799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44944,7 +45646,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "R29")
+					(reference "R409")
 					(unit 1)
 				)
 			)
@@ -45041,7 +45743,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "84c501be-4f12-41ee-8919-d248e2354295")
-		(property "Reference" "D1"
+		(property "Reference" "D101"
 			(at 471.1065 261.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45147,7 +45849,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "D1")
+					(reference "D101")
 					(unit 1)
 				)
 			)
@@ -45165,7 +45867,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8672fd71-e2fe-463b-b805-d6085616411f")
-		(property "Reference" "U10"
+		(property "Reference" "U103"
 			(at 113.03 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45272,7 +45974,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "U10")
+					(reference "U103")
 					(unit 1)
 				)
 			)
@@ -45366,7 +46068,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "86da8f2e-64b9-4259-8f3c-9eb323a29435")
-		(property "Reference" "C25"
+		(property "Reference" "C115"
 			(at 84.328 44.958 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45463,7 +46165,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C25")
+					(reference "C115")
 					(unit 1)
 				)
 			)
@@ -45779,6 +46481,135 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x08_Socket")
+		(at 575.31 215.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8a7fd4ba-d4f6-4a88-8f79-8f40aeca5b43")
+		(property "Reference" "J304"
+			(at 575.31 212.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_Power_3F_Out"
+			(at 575.31 219.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_VH_B8PS-VH_1x08_P3.96mm_Horizontal"
+			(at 575.31 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 575.31 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 575.31 215.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Floor" "3F"
+			(at 575.31 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "JST"
+			(at 575.31 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "B8PS-VH(LF)(SN)"
+			(at 575.31 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b4876ac4-6b0c-480d-8d65-0a3d5436072f")
+		)
+		(pin "2"
+			(uuid "8a51e3b5-2daa-4dfe-bf97-2c999d7d71cf")
+		)
+		(pin "3"
+			(uuid "cf456ac4-07c4-437c-bf8c-f85f0e37cabe")
+		)
+		(pin "4"
+			(uuid "6f2c1d03-ca47-4aff-b996-e4467777c1a7")
+		)
+		(pin "5"
+			(uuid "7d21c40d-d068-41bf-9a9f-adbcc6a54adc")
+		)
+		(pin "6"
+			(uuid "251ee458-8a82-4ec4-8f5d-e47f26ff62c0")
+		)
+		(pin "7"
+			(uuid "3e726ecf-ecd6-498b-92c7-091588d25566")
+		)
+		(pin "8"
+			(uuid "e508a06e-69df-4be3-9cc3-87a4acc03e47")
+		)
+		(instances
+			(project "WR2-1_PCB"
+				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
+					(reference "J304")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 71.12 31.75 180)
 		(unit 1)
@@ -45868,7 +46699,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8db964dd-e9c6-4bf4-bc2e-d244873470e2")
-		(property "Reference" "R28"
+		(property "Reference" "R213"
 			(at 521.97 273.05 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45963,7 +46794,84 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "R28")
+					(reference "R213")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 570.23 213.36 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8fc67508-0b56-4995-a47c-1c5a72202bc1")
+		(property "Reference" "#PWR0171"
+			(at 570.23 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 565.73 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 570.23 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 570.23 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 490.22 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d4574b65-6c39-4513-a971-587f91f2cb7e")
+		)
+		(instances
+			(project "WR2-1_PCB"
+				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
+					(reference "#PWR0171")
 					(unit 1)
 				)
 			)
@@ -45980,7 +46888,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8fde7f11-838c-4c75-9763-7e04835280a3")
-		(property "Reference" "SW3"
+		(property "Reference" "SW402"
 			(at 156.718 357.632 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46078,7 +46986,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "SW3")
+					(reference "SW402")
 					(unit 1)
 				)
 			)
@@ -46251,7 +47159,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9396a17a-e3cd-479c-baa3-a181480020fa")
-		(property "Reference" "J12"
+		(property "Reference" "J102"
 			(at 385.572 400.05 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46366,7 +47274,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "J12")
+					(reference "J102")
 					(unit 1)
 				)
 			)
@@ -46451,6 +47359,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+6V")
+		(at 570.23 218.44 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "93b43b40-d4ab-4615-8f70-793a3e973d58")
+		(property "Reference" "#PWR0173"
+			(at 570.23 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+6V"
+			(at 565.73 218.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 570.23 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 570.23 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+6V\""
+			(at 356.87 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "017faf95-6eb1-4970-a027-7a1baeafffce")
+		)
+		(instances
+			(project "WR2-1_PCB"
+				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
+					(reference "#PWR0173")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:L_Small")
 		(at 134.62 46.99 90)
 		(unit 1)
@@ -46461,7 +47447,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9567cf5a-8279-4fc0-ac90-113e9693e040")
-		(property "Reference" "L3"
+		(property "Reference" "L103"
 			(at 139.446 42.672 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46556,7 +47542,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "L3")
+					(reference "L103")
 					(unit 1)
 				)
 			)
@@ -46651,7 +47637,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "96a1b864-ab30-49e4-b6fe-e2107fb99b48")
-		(property "Reference" "R13"
+		(property "Reference" "R403"
 			(at 68.834 269.748 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46748,7 +47734,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "R13")
+					(reference "R403")
 					(unit 1)
 				)
 			)
@@ -46999,7 +47985,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9adbb292-75d1-4e9b-a12e-db1c470ad198")
-		(property "Reference" "R24"
+		(property "Reference" "R407"
 			(at 335.788 346.964 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47094,7 +48080,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "R24")
+					(reference "R407")
 					(unit 1)
 				)
 			)
@@ -47191,7 +48177,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9bd3f7d7-4e95-44f9-b60f-1ef7fe0534fd")
-		(property "Reference" "U4"
+		(property "Reference" "U202"
 			(at 196.85 52.7049 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47300,7 +48286,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "U4")
+					(reference "U202")
 					(unit 1)
 				)
 			)
@@ -47317,7 +48303,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9c78110f-e8b2-4b63-a3e9-d1f7b7038b75")
-		(property "Reference" "R21"
+		(property "Reference" "R404"
 			(at 441.198 25.654 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47414,7 +48400,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "R21")
+					(reference "R404")
 					(unit 1)
 				)
 			)
@@ -47432,7 +48418,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9d717804-1b75-4f8c-b67c-95bdc26b4387")
-		(property "Reference" "R37"
+		(property "Reference" "R110"
 			(at 63.5 59.6899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47529,7 +48515,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "R37")
+					(reference "R110")
 					(unit 1)
 				)
 			)
@@ -47548,7 +48534,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9e917d1d-cad0-4b8d-9c7e-67339ab21a23")
-		(property "Reference" "C51"
+		(property "Reference" "C419"
 			(at 490.2263 133.35 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47643,7 +48629,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C51")
+					(reference "C419")
 					(unit 1)
 				)
 			)
@@ -48046,7 +49032,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a50447e4-0499-4ca0-bfb9-16eba443545a")
-		(property "Reference" "H9"
+		(property "Reference" "H301"
 			(at 544.83 297.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48115,7 +49101,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "H9")
+					(reference "H301")
 					(unit 1)
 				)
 			)
@@ -48211,7 +49197,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a61be7e9-0bc6-4607-9e74-8bea33ab2153")
-		(property "Reference" "F1"
+		(property "Reference" "F401"
 			(at 433.07 24.13 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48307,7 +49293,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "F1")
+					(reference "F401")
 					(unit 1)
 				)
 			)
@@ -48401,7 +49387,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a823039d-1548-46f2-9f61-fb1af6c9464d")
-		(property "Reference" "L2"
+		(property "Reference" "L101"
 			(at 139.446 73.152 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48496,7 +49482,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "L2")
+					(reference "L101")
 					(unit 1)
 				)
 			)
@@ -48513,7 +49499,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a83c0794-4c17-4ca3-b4fd-2027de7fe25b")
-		(property "Reference" "R5"
+		(property "Reference" "R204"
 			(at 210.82 162.814 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48608,7 +49594,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "R5")
+					(reference "R204")
 					(unit 1)
 				)
 			)
@@ -48703,7 +49689,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a8cc36eb-931d-4906-b04b-c01245e3384a")
-		(property "Reference" "C23"
+		(property "Reference" "C105"
 			(at 155.956 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48800,7 +49786,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C23")
+					(reference "C105")
 					(unit 1)
 				)
 			)
@@ -48895,7 +49881,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aaa47a61-1fdc-4e0e-8521-5bf8ed5f66af")
-		(property "Reference" "R36"
+		(property "Reference" "R109"
 			(at 47.244 50.546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48992,7 +49978,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "R36")
+					(reference "R109")
 					(unit 1)
 				)
 			)
@@ -49010,7 +49996,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aacbc806-65ed-486f-a31f-d29cf25b3f3e")
-		(property "Reference" "C15"
+		(property "Reference" "C111"
 			(at 151.384 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49107,7 +50093,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C15")
+					(reference "C111")
 					(unit 1)
 				)
 			)
@@ -49124,7 +50110,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aad82cea-f80d-47bd-acb6-cc7395f9f703")
-		(property "Reference" "R6"
+		(property "Reference" "R103"
 			(at 136.906 112.522 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49221,7 +50207,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "R6")
+					(reference "R103")
 					(unit 1)
 				)
 			)
@@ -49395,7 +50381,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "afc11963-c368-4fa7-b9f1-12c78020e28b")
-		(property "Reference" "H3"
+		(property "Reference" "H103"
 			(at 519.43 307.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49464,7 +50450,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "H3")
+					(reference "H103")
 					(unit 1)
 				)
 			)
@@ -49481,7 +50467,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "affb0b9a-117b-4ed8-a9c1-cd7eec93e3ca")
-		(property "Reference" "J14"
+		(property "Reference" "J207"
 			(at 543.56 349.25 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49614,7 +50600,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "J14")
+					(reference "J207")
 					(unit 1)
 				)
 			)
@@ -49697,6 +50683,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 570.23 190.5 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b199256f-9288-49f7-93d7-0ec21416f020")
+		(property "Reference" "#PWR0166"
+			(at 570.23 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 565.73 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 570.23 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 570.23 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 53.34 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e1709675-4c56-49f7-8d0f-c2310dd1ad4b")
+		)
+		(instances
+			(project "WR2-1_PCB"
+				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
+					(reference "#PWR0166")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 39.37 215.9 0)
 		(unit 1)
@@ -49769,6 +50833,135 @@
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
 					(reference "#PWR026")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x08_Socket")
+		(at 575.31 185.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b3b17d1a-ff18-476c-8a90-012435b18087")
+		(property "Reference" "J209"
+			(at 575.31 181.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_Power_2F_Out"
+			(at 575.31 189.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_VH_B8PS-VH_1x08_P3.96mm_Horizontal"
+			(at 575.31 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 575.31 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 575.31 185.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Floor" "2F"
+			(at 575.31 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "JST"
+			(at 575.31 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "B8PS-VH(LF)(SN)"
+			(at 575.31 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "83b62626-2ac7-4d4d-a5e8-4b7f85c4dcf9")
+		)
+		(pin "2"
+			(uuid "f3ae07dc-052b-435e-a5f1-d8f747afb217")
+		)
+		(pin "3"
+			(uuid "da3c7522-7c10-4f95-b38f-5501e670b6c7")
+		)
+		(pin "4"
+			(uuid "ca5a9f26-fb12-4cda-99bf-415cc636927e")
+		)
+		(pin "5"
+			(uuid "2fb6c7b8-3d19-4677-96b6-87e56a2bcae6")
+		)
+		(pin "6"
+			(uuid "6c2a61be-8243-4400-b6ff-cb951c8234e7")
+		)
+		(pin "7"
+			(uuid "6f2dde6b-346f-4b71-ab07-dc1bddbdafb4")
+		)
+		(pin "8"
+			(uuid "d546d97e-3c53-48ba-b058-2039e2bd4cc0")
+		)
+		(instances
+			(project "WR2-1_PCB"
+				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
+					(reference "J209")
 					(unit 1)
 				)
 			)
@@ -50172,7 +51365,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b53583ef-a7c9-4cdf-8d3d-05e75d3bd27c")
-		(property "Reference" "IC4"
+		(property "Reference" "IC404"
 			(at 460.502 208.788 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50345,7 +51538,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "IC4")
+					(reference "IC404")
 					(unit 1)
 				)
 			)
@@ -50594,7 +51787,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b786da9c-4ad3-430c-b489-f2977f4ff64c")
-		(property "Reference" "J3"
+		(property "Reference" "J202"
 			(at 335.915 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50692,7 +51885,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "J3")
+					(reference "J202")
 					(unit 1)
 				)
 			)
@@ -50710,7 +51903,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b8c550a5-8ac5-4e3d-a078-ae87e98a0c17")
-		(property "Reference" "C65"
+		(property "Reference" "C114"
 			(at 435.61 319.532 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50807,7 +52000,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C65")
+					(reference "C114")
 					(unit 1)
 				)
 			)
@@ -50981,7 +52174,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bb3a85cf-11a8-4b19-bf4e-db77d689b2fc")
-		(property "Reference" "C29"
+		(property "Reference" "C119"
 			(at 155.956 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51078,7 +52271,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C29")
+					(reference "C119")
 					(unit 1)
 				)
 			)
@@ -51173,7 +52366,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bbb58d37-aa95-417d-ab1c-b1c17c467eec")
-		(property "Reference" "C13"
+		(property "Reference" "C209"
 			(at 363.22 62.484 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51268,7 +52461,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C13")
+					(reference "C209")
 					(unit 1)
 				)
 			)
@@ -51286,7 +52479,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bbf345b0-f218-441c-b3cd-7a05e3e315db")
-		(property "Reference" "C37"
+		(property "Reference" "C405"
 			(at 83.058 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51383,7 +52576,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C37")
+					(reference "C405")
 					(unit 1)
 				)
 			)
@@ -51401,7 +52594,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bc313780-5820-4e64-9782-a061e630b53e")
-		(property "Reference" "R27"
+		(property "Reference" "R212"
 			(at 521.97 262.89 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51496,7 +52689,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "R27")
+					(reference "R212")
 					(unit 1)
 				)
 			)
@@ -51513,7 +52706,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bc47fc32-cf15-469a-909c-1ff0259cd9a7")
-		(property "Reference" "U2"
+		(property "Reference" "U201"
 			(at 273.05 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51795,7 +52988,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "U2")
+					(reference "U201")
 					(unit 1)
 				)
 			)
@@ -51890,7 +53083,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bd9c1d86-9122-4704-87a6-56496b16d728")
-		(property "Reference" "C34"
+		(property "Reference" "C122"
 			(at 73.914 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51987,7 +53180,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C34")
+					(reference "C122")
 					(unit 1)
 				)
 			)
@@ -52005,7 +53198,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bf01c487-a4ab-4cd0-bd69-12d75980563d")
-		(property "Reference" "R25"
+		(property "Reference" "R107"
 			(at 450.85 262.89 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52100,7 +53293,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "R25")
+					(reference "R107")
 					(unit 1)
 				)
 			)
@@ -52118,7 +53311,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bf199de5-e0a6-4acc-adbf-a718996a1f92")
-		(property "Reference" "C3"
+		(property "Reference" "C201"
 			(at 27.94 80.01 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52213,7 +53406,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C3")
+					(reference "C201")
 					(unit 1)
 				)
 			)
@@ -52231,7 +53424,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c04dd7cf-bf37-4ae2-9d4e-f2609bd8dfb2")
-		(property "Reference" "H1"
+		(property "Reference" "H101"
 			(at 519.43 297.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52300,7 +53493,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "H1")
+					(reference "H101")
 					(unit 1)
 				)
 			)
@@ -52396,7 +53589,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c2bd9b5e-7734-48ec-90d1-2e5facba1e65")
-		(property "Reference" "R1"
+		(property "Reference" "R401"
 			(at 85.09 287.02 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52491,7 +53684,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "R1")
+					(reference "R401")
 					(unit 1)
 				)
 			)
@@ -52666,7 +53859,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c5df0b2c-f475-465e-a0d8-09a6e161649d")
-		(property "Reference" "C2"
+		(property "Reference" "C402"
 			(at 64.77 341.6362 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52763,7 +53956,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C2")
+					(reference "C402")
 					(unit 1)
 				)
 			)
@@ -53092,7 +54285,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ca12f4f7-1a36-49b9-9112-5c8711e6bec1")
-		(property "Reference" "U6"
+		(property "Reference" "U203"
 			(at 306.07 41.8398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53205,7 +54398,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "U6")
+					(reference "U203")
 					(unit 1)
 				)
 			)
@@ -53222,7 +54415,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cbf94e32-9271-4642-80bb-6b9657453ce7")
-		(property "Reference" "R23"
+		(property "Reference" "R406"
 			(at 506.73 124.4599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53319,7 +54512,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "R23")
+					(reference "R406")
 					(unit 1)
 				)
 			)
@@ -53337,7 +54530,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ccecdf26-63a3-4246-bda5-1f3003f9f63f")
-		(property "Reference" "C4"
+		(property "Reference" "C202"
 			(at 27.94 83.82 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53432,7 +54625,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C4")
+					(reference "C202")
 					(unit 1)
 				)
 			)
@@ -53528,7 +54721,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cd1cd893-8dbb-4585-93f0-53a56ed5275e")
-		(property "Reference" "H15"
+		(property "Reference" "H403"
 			(at 557.53 307.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53597,7 +54790,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "H15")
+					(reference "H403")
 					(unit 1)
 				)
 			)
@@ -53615,7 +54808,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ce5b22ec-bb8b-41bc-bc8d-aeddc35d8e22")
-		(property "Reference" "C69"
+		(property "Reference" "C303"
 			(at 408.94 319.532 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53712,7 +54905,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C69")
+					(reference "C303")
 					(unit 1)
 				)
 			)
@@ -53882,7 +55075,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cfc94934-f01d-410b-ad30-967acae2a4dd")
-		(property "Reference" "U2"
+		(property "Reference" "U201"
 			(at 57.658 76.454 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54167,7 +55360,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "U2")
+					(reference "U201")
 					(unit 2)
 				)
 			)
@@ -54331,6 +55524,84 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 570.23 215.9 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d279c607-9128-45bc-b28a-29f9470f1f63")
+		(property "Reference" "#PWR0172"
+			(at 570.23 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 565.73 215.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 570.23 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 570.23 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 53.34 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0a0e955a-0def-4fc6-8025-c41a8914a356")
+		)
+		(instances
+			(project "WR2-1_PCB"
+				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
+					(reference "#PWR0172")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 147.32 317.5 90)
 		(unit 1)
 		(body_style 1)
@@ -54420,7 +55691,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d3a8fca9-9aa8-4d00-b3a6-628255ebe043")
-		(property "Reference" "R31"
+		(property "Reference" "R411"
 			(at 468.63 157.4799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54517,7 +55788,85 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "R31")
+					(reference "R411")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 570.23 185.42 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d4831aa5-28e6-49ca-a812-3481b6028e2c")
+		(property "Reference" "#PWR0164"
+			(at 570.23 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 565.73 185.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 570.23 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 570.23 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 53.34 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3b9a7fa4-4852-49bd-b479-ed5225b8bbb8")
+		)
+		(instances
+			(project "WR2-1_PCB"
+				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
+					(reference "#PWR0164")
 					(unit 1)
 				)
 			)
@@ -54535,7 +55884,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d4ac5140-d863-473f-b0c3-7508477fe44c")
-		(property "Reference" "J11"
+		(property "Reference" "J206"
 			(at 385.064 369.57 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54650,7 +55999,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "J11")
+					(reference "J206")
 					(unit 1)
 				)
 			)
@@ -54668,7 +56017,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d4ec99cc-310e-41fc-8598-f544baafdf17")
-		(property "Reference" "C7"
+		(property "Reference" "C205"
 			(at 27.94 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54763,7 +56112,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C7")
+					(reference "C205")
 					(unit 1)
 				)
 			)
@@ -54858,7 +56207,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d75c0b74-bc79-488a-a2c0-47c709e30cfa")
-		(property "Reference" "J16"
+		(property "Reference" "J208"
 			(at 575.31 358.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54958,7 +56307,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "J16")
+					(reference "J208")
 					(unit 1)
 				)
 			)
@@ -54976,7 +56325,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d9277156-3233-4a02-8588-a1a2e904f0ac")
-		(property "Reference" "C57"
+		(property "Reference" "C124"
 			(at 517.144 37.846 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -55073,7 +56422,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C57")
+					(reference "C124")
 					(unit 1)
 				)
 			)
@@ -55091,7 +56440,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d929f9b5-3bf8-47bb-904e-da2f3efa57f9")
-		(property "Reference" "C48"
+		(property "Reference" "C416"
 			(at 556.006 97.028 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -55188,7 +56537,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C48")
+					(reference "C416")
 					(unit 1)
 				)
 			)
@@ -55429,6 +56778,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 570.23 220.98 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dda1f1b0-b55e-41fb-b97d-fb26fb425109")
+		(property "Reference" "#PWR0174"
+			(at 570.23 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 565.73 220.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 570.23 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 570.23 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 53.34 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a2aab320-0a2e-4577-9812-2327a1bdddf7")
+		)
+		(instances
+			(project "WR2-1_PCB"
+				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
+					(reference "#PWR0174")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_name "C_Small_7")
 		(lib_id "Device:C_Small")
 		(at 398.78 314.96 0)
@@ -55440,7 +56867,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "de1a3223-2611-42a1-a6f3-e8aa3af93275")
-		(property "Reference" "C70"
+		(property "Reference" "C426"
 			(at 397.51 319.532 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -55537,7 +56964,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C70")
+					(reference "C426")
 					(unit 1)
 				)
 			)
@@ -55554,7 +56981,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "de97ca63-57f5-4b35-9c60-fe7e789176ee")
-		(property "Reference" "R17"
+		(property "Reference" "R208"
 			(at 329.184 231.648 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -55651,7 +57078,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "R17")
+					(reference "R208")
 					(unit 1)
 				)
 			)
@@ -55669,7 +57096,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "df296d2b-af56-42c9-9adc-17c33b25d2fc")
-		(property "Reference" "C63"
+		(property "Reference" "C216"
 			(at 427.99 319.532 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -55766,7 +57193,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C63")
+					(reference "C216")
 					(unit 1)
 				)
 			)
@@ -55863,7 +57290,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e1d5ec23-dd9a-4e28-a8bd-04f891d27778")
-		(property "Reference" "D4"
+		(property "Reference" "D202"
 			(at 542.2265 271.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -55969,7 +57396,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "D4")
+					(reference "D202")
 					(unit 1)
 				)
 			)
@@ -56221,7 +57648,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e44027e6-d15f-417f-8c31-8e96d51df9ae")
-		(property "Reference" "C49"
+		(property "Reference" "C417"
 			(at 548.386 97.028 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -56318,7 +57745,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C49")
+					(reference "C417")
 					(unit 1)
 				)
 			)
@@ -56336,7 +57763,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e518ec84-5b6f-4699-a924-f9ed396a2f61")
-		(property "Reference" "J1"
+		(property "Reference" "J101"
 			(at 26.035 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -56431,7 +57858,85 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "J1")
+					(reference "J101")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 570.23 195.58 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e7ed792d-26ee-4971-a738-3928d76c8420")
+		(property "Reference" "#PWR0168"
+			(at 570.23 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 565.73 195.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 570.23 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 570.23 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 53.34 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "388f4b85-e7d4-4a53-8903-e32e8b4ce8c1")
+		)
+		(instances
+			(project "WR2-1_PCB"
+				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
+					(reference "#PWR0168")
 					(unit 1)
 				)
 			)
@@ -56449,7 +57954,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e851fbf7-39d3-4040-bf7f-d6853597488e")
-		(property "Reference" "IC1"
+		(property "Reference" "IC401"
 			(at 267.97 336.55 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -56672,7 +58177,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "IC1")
+					(reference "IC401")
 					(unit 1)
 				)
 			)
@@ -56689,7 +58194,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e8b3f048-c5b9-4021-b453-568900888e07")
-		(property "Reference" "R22"
+		(property "Reference" "R405"
 			(at 451.612 25.654 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -56786,7 +58291,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "R22")
+					(reference "R405")
 					(unit 1)
 				)
 			)
@@ -56803,7 +58308,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e9edf64c-b735-4057-ab1c-cc1311006d91")
-		(property "Reference" "L1"
+		(property "Reference" "L102"
 			(at 139.446 106.172 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -56898,7 +58403,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "L1")
+					(reference "L102")
 					(unit 1)
 				)
 			)
@@ -56916,7 +58421,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "eb33d873-9db0-4088-8dbf-2a2a2f8c928a")
-		(property "Reference" "U8"
+		(property "Reference" "U102"
 			(at 113.03 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57023,7 +58528,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "U8")
+					(reference "U102")
 					(unit 1)
 				)
 			)
@@ -57040,7 +58545,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eb838667-8860-4d47-ab8f-383f1d8ef761")
-		(property "Reference" "C21"
+		(property "Reference" "C103"
 			(at 130.302 70.104 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57137,7 +58642,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C21")
+					(reference "C103")
 					(unit 1)
 				)
 			)
@@ -57155,7 +58660,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ed2fbdd9-1a27-4a35-857b-d40530c2d2e8")
-		(property "Reference" "J4"
+		(property "Reference" "J203"
 			(at 335.915 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57253,7 +58758,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "J4")
+					(reference "J203")
 					(unit 1)
 				)
 			)
@@ -57271,7 +58776,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ed31eed8-4d25-4639-9481-946dd8b121f1")
-		(property "Reference" "R4"
+		(property "Reference" "R203"
 			(at 320.04 95.2499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57368,7 +58873,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "R4")
+					(reference "R203")
 					(unit 1)
 				)
 			)
@@ -57464,7 +58969,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "edfad422-fcb9-438d-b9d1-7541426192ee")
-		(property "Reference" "U3"
+		(property "Reference" "U402"
 			(at 110.49 321.31 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57586,7 +59091,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "U3")
+					(reference "U402")
 					(unit 1)
 				)
 			)
@@ -57604,7 +59109,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ee123a24-fcb9-41ca-821c-c5ebf5ebf62e")
-		(property "Reference" "C46"
+		(property "Reference" "C414"
 			(at 573.786 97.028 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57701,7 +59206,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C46")
+					(reference "C414")
 					(unit 1)
 				)
 			)
@@ -57796,7 +59301,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ef2422ad-d130-4d45-8b33-7e1e720a2f15")
-		(property "Reference" "R7"
+		(property "Reference" "R104"
 			(at 144.78 120.6499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57893,7 +59398,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "R7")
+					(reference "R104")
 					(unit 1)
 				)
 			)
@@ -57911,7 +59416,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ef6ff077-00d3-4804-b7cd-90cfea2e4fd9")
-		(property "Reference" "C18"
+		(property "Reference" "C113"
 			(at 160.528 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -58008,7 +59513,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C18")
+					(reference "C113")
 					(unit 1)
 				)
 			)
@@ -58103,7 +59608,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f1da4d88-ef10-4010-8501-9c2bcccb94fe")
-		(property "Reference" "FB2"
+		(property "Reference" "FB402"
 			(at 471.678 97.536 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -58198,7 +59703,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "FB2")
+					(reference "FB402")
 					(unit 1)
 				)
 			)
@@ -58450,7 +59955,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f4a8cb9d-8531-4c90-95b5-f4267ff3c1c8")
-		(property "Reference" "H12"
+		(property "Reference" "H304"
 			(at 544.83 312.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -58519,7 +60024,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "H12")
+					(reference "H304")
 					(unit 1)
 				)
 			)
@@ -58537,7 +60042,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f68d2863-2770-4612-8ee3-b73e86e507f2")
-		(property "Reference" "J6"
+		(property "Reference" "J301"
 			(at 379.73 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -58746,7 +60251,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "J6")
+					(reference "J301")
 					(unit 1)
 				)
 			)
@@ -58921,7 +60426,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f7b69070-5d05-4431-a74a-0f3a5474080f")
-		(property "Reference" "C59"
+		(property "Reference" "C301"
 			(at 412.75 319.532 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -59018,7 +60523,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C59")
+					(reference "C301")
 					(unit 1)
 				)
 			)
@@ -59114,7 +60619,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f8299022-639b-4ace-a611-b2a7caa70a9f")
-		(property "Reference" "H11"
+		(property "Reference" "H303"
 			(at 544.83 307.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -59183,7 +60688,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "H11")
+					(reference "H303")
 					(unit 1)
 				)
 			)
@@ -59279,7 +60784,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f9e58f04-7aa6-444f-ad1e-b177b8d26284")
-		(property "Reference" "C36"
+		(property "Reference" "C404"
 			(at 82.296 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -59376,7 +60881,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C36")
+					(reference "C404")
 					(unit 1)
 				)
 			)
@@ -59394,7 +60899,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fae486af-8809-4ac4-9ba9-ee789bf15191")
-		(property "Reference" "U12"
+		(property "Reference" "U406"
 			(at 534.2733 224.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -59677,7 +61182,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "U12")
+					(reference "U406")
 					(unit 1)
 				)
 			)
@@ -59850,7 +61355,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fc119e31-f9ab-46bc-b8e5-d86744edf5c9")
-		(property "Reference" "IC6"
+		(property "Reference" "IC406"
 			(at 127 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60022,7 +61527,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "IC6")
+					(reference "IC406")
 					(unit 1)
 				)
 			)
@@ -60196,7 +61701,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fdc8c9f0-0dd3-4708-b1ae-471281e9aead")
-		(property "Reference" "C71"
+		(property "Reference" "C427"
 			(at 506.73 116.84 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60293,7 +61798,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C71")
+					(reference "C427")
 					(unit 1)
 				)
 			)
@@ -60310,7 +61815,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ff112623-9488-459f-b998-bdfc62c74d12")
-		(property "Reference" "Y1"
+		(property "Reference" "Y401"
 			(at 494.538 140.716 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60407,7 +61912,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "Y1")
+					(reference "Y401")
 					(unit 1)
 				)
 			)
@@ -60425,7 +61930,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ff5926ed-3241-439c-98b5-1565aa514df4")
-		(property "Reference" "C47"
+		(property "Reference" "C415"
 			(at 552.196 97.028 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60522,1475 +62027,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C47")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-	(lib_name "Connector:Conn_01x08_Socket")
-	(lib_id "Connector:Conn_01x08_Socket")
-	(at 575.31 185.42 0)
-	(unit 1)
-	(exclude_from_sim no)
-	(in_bom yes)
-	(on_board yes)
-	(dnp no)
-	(uuid "b3b17d1a-ff18-476c-8a90-012435b18087")
-	(property "Reference" "J17"
-		(at 575.31 181.61 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
-	(property "Value" "Conn_Power_2F_Out"
-		(at 575.31 189.23 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
-	(property "Footprint" "Connector_JST:JST_VH_B8PS-VH_1x08_P3.96mm_Horizontal"
-		(at 575.31 185.42 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(hide yes)
-		)
-	)
-	(property "Datasheet" "~"
-		(at 575.31 185.42 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(hide yes)
-		)
-	)
-		(property "Floor" "2F"
-		(at 575.31 185.42 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(hide yes)
-		)
-	)
-		(property "Manufacturer" "JST"
-		(at 575.31 185.42 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(hide yes)
-		)
-	)
-		(property "MPN" "B8PS-VH(LF)(SN)"
-		(at 575.31 185.42 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(hide yes)
-		)
-	)
-	(pin "1"
-	(uuid "83b62626-2ac7-4d4d-a5e8-4b7f85c4dcf9")
-)
-	(pin "2"
-	(uuid "f3ae07dc-052b-435e-a5f1-d8f747afb217")
-)
-	(pin "3"
-	(uuid "da3c7522-7c10-4f95-b38f-5501e670b6c7")
-)
-	(pin "4"
-	(uuid "ca5a9f26-fb12-4cda-99bf-415cc636927e")
-)
-	(pin "5"
-	(uuid "2fb6c7b8-3d19-4677-96b6-87e56a2bcae6")
-)
-	(pin "6"
-	(uuid "6c2a61be-8243-4400-b6ff-cb951c8234e7")
-)
-	(pin "7"
-	(uuid "6f2dde6b-346f-4b71-ab07-dc1bddbdafb4")
-)
-	(pin "8"
-	(uuid "d546d97e-3c53-48ba-b058-2039e2bd4cc0")
-)
-	(instances
-		(project "WR2-1_PCB"
-			(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-				(reference "J17")
-				(unit 1)
-			)
-		)
-	)
-)
-	(symbol
-	(lib_name "Connector:Conn_01x08_Socket")
-	(lib_id "Connector:Conn_01x08_Socket")
-	(at 575.31 215.9 0)
-	(unit 1)
-	(exclude_from_sim no)
-	(in_bom yes)
-	(on_board yes)
-	(dnp no)
-	(uuid "8a7fd4ba-d4f6-4a88-8f79-8f40aeca5b43")
-	(property "Reference" "J18"
-		(at 575.31 212.09 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
-	(property "Value" "Conn_Power_3F_Out"
-		(at 575.31 219.71 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
-	(property "Footprint" "Connector_JST:JST_VH_B8PS-VH_1x08_P3.96mm_Horizontal"
-		(at 575.31 215.9 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(hide yes)
-		)
-	)
-	(property "Datasheet" "~"
-		(at 575.31 215.9 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(hide yes)
-		)
-	)
-		(property "Floor" "3F"
-		(at 575.31 215.9 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(hide yes)
-		)
-	)
-		(property "Manufacturer" "JST"
-		(at 575.31 215.9 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(hide yes)
-		)
-	)
-		(property "MPN" "B8PS-VH(LF)(SN)"
-		(at 575.31 215.9 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(hide yes)
-		)
-	)
-	(pin "1"
-	(uuid "b4876ac4-6b0c-480d-8d65-0a3d5436072f")
-)
-	(pin "2"
-	(uuid "8a51e3b5-2daa-4dfe-bf97-2c999d7d71cf")
-)
-	(pin "3"
-	(uuid "cf456ac4-07c4-437c-bf8c-f85f0e37cabe")
-)
-	(pin "4"
-	(uuid "6f2c1d03-ca47-4aff-b996-e4467777c1a7")
-)
-	(pin "5"
-	(uuid "7d21c40d-d068-41bf-9a9f-adbcc6a54adc")
-)
-	(pin "6"
-	(uuid "251ee458-8a82-4ec4-8f5d-e47f26ff62c0")
-)
-	(pin "7"
-	(uuid "3e726ecf-ecd6-498b-92c7-091588d25566")
-)
-	(pin "8"
-	(uuid "e508a06e-69df-4be3-9cc3-87a4acc03e47")
-)
-	(instances
-		(project "WR2-1_PCB"
-			(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-				(reference "J18")
-				(unit 1)
-			)
-		)
-	)
-)
-	(symbol_instances
-		(path "/0cd90656-fc87-4255-9785-45f122d1f505/b3b17d1a-ff18-476c-8a90-012435b18087"
-			(reference "J17")
-			(unit 1)
-			(value "Conn_Power_2F_Out")
-			(footprint "")
-		)
-		(path "/0cd90656-fc87-4255-9785-45f122d1f505/8a7fd4ba-d4f6-4a88-8f79-8f40aeca5b43"
-			(reference "J18")
-			(unit 1)
-			(value "Conn_Power_3F_Out")
-			(footprint "")
-		)
-)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 570.23 177.8 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5fa7ca4f-f2f7-48d9-b625-114e638aa578")
-		(property "Reference" "#PWR0161"
-			(at 570.23 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 565.73 177.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 570.23 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 570.23 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 317.5 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9c8cf299-6530-4ad0-b5e6-884adac2c02c")
-		)
-		(instances
-			(project "WR2-1_PCB"
-				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "#PWR0161")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 570.23 180.34 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "27011298-b956-4a39-b119-9f151fff84b8")
-		(property "Reference" "#PWR0162"
-			(at 570.23 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 565.73 180.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 570.23 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 570.23 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 53.34 207.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2b899486-fb47-4f06-9ee0-b3e5e71af679")
-		)
-		(instances
-			(project "WR2-1_PCB"
-				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "#PWR0162")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 570.23 182.88 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "60767d07-54d1-41c7-b4df-573a9fac5db2")
-		(property "Reference" "#PWR0163"
-			(at 570.23 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 565.73 182.88 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 570.23 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 570.23 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 490.22 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "04e24ced-3382-40a6-b256-4ce3568d2a98")
-		)
-		(instances
-			(project "WR2-1_PCB"
-				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "#PWR0163")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 570.23 185.42 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d4831aa5-28e6-49ca-a812-3481b6028e2c")
-		(property "Reference" "#PWR0164"
-			(at 570.23 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 565.73 185.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 570.23 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 570.23 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 53.34 207.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3b9a7fa4-4852-49bd-b479-ed5225b8bbb8")
-		)
-		(instances
-			(project "WR2-1_PCB"
-				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "#PWR0164")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+6V")
-		(at 570.23 187.96 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "656531e5-db57-4ca4-a82f-16940ab2e167")
-		(property "Reference" "#PWR0165"
-			(at 570.23 187.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+6V"
-			(at 565.73 187.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 570.23 187.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 570.23 187.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+6V\""
-			(at 356.87 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5a6157cd-f48f-4fe4-a0fb-29ca0bac52bd")
-		)
-		(instances
-			(project "WR2-1_PCB"
-				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "#PWR0165")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 570.23 190.5 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b199256f-9288-49f7-93d7-0ec21416f020")
-		(property "Reference" "#PWR0166"
-			(at 570.23 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 565.73 190.5 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 570.23 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 570.23 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 53.34 207.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e1709675-4c56-49f7-8d0f-c2310dd1ad4b")
-		)
-		(instances
-			(project "WR2-1_PCB"
-				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "#PWR0166")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VDD")
-		(at 570.23 193.04 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "198ea081-f8d4-46eb-bb2a-29b5adab292b")
-		(property "Reference" "#PWR0167"
-			(at 570.23 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VDDUSB"
-			(at 565.73 193.04 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 570.23 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 570.23 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VDD\""
-			(at 48.26 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "244e33f5-9e9a-44de-90d9-c9184be783bb")
-		)
-		(instances
-			(project "WR2-1_PCB"
-				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "#PWR0167")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 570.23 195.58 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e7ed792d-26ee-4971-a738-3928d76c8420")
-		(property "Reference" "#PWR0168"
-			(at 570.23 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 565.73 195.58 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 570.23 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 570.23 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 53.34 207.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "388f4b85-e7d4-4a53-8903-e32e8b4ce8c1")
-		)
-		(instances
-			(project "WR2-1_PCB"
-				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "#PWR0168")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 570.23 208.28 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "44a4bc1d-2acc-4afe-bd04-74816db3f003")
-		(property "Reference" "#PWR0169"
-			(at 570.23 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 565.73 208.28 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 570.23 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 570.23 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 317.5 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5e0055a2-83d7-48e5-8618-307a432778a9")
-		)
-		(instances
-			(project "WR2-1_PCB"
-				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "#PWR0169")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 570.23 210.82 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7d95db83-c566-4f71-8ac8-b881fc2688ad")
-		(property "Reference" "#PWR0170"
-			(at 570.23 210.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 565.73 210.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 570.23 210.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 570.23 210.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 53.34 207.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0a052d48-92e3-4b43-ae36-2e401993be2f")
-		)
-		(instances
-			(project "WR2-1_PCB"
-				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "#PWR0170")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 570.23 213.36 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8fc67508-0b56-4995-a47c-1c5a72202bc1")
-		(property "Reference" "#PWR0171"
-			(at 570.23 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 565.73 213.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 570.23 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 570.23 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 490.22 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d4574b65-6c39-4513-a971-587f91f2cb7e")
-		)
-		(instances
-			(project "WR2-1_PCB"
-				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "#PWR0171")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 570.23 215.9 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d279c607-9128-45bc-b28a-29f9470f1f63")
-		(property "Reference" "#PWR0172"
-			(at 570.23 215.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 565.73 215.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 570.23 215.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 570.23 215.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 53.34 207.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0a0e955a-0def-4fc6-8025-c41a8914a356")
-		)
-		(instances
-			(project "WR2-1_PCB"
-				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "#PWR0172")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+6V")
-		(at 570.23 218.44 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "93b43b40-d4ab-4615-8f70-793a3e973d58")
-		(property "Reference" "#PWR0173"
-			(at 570.23 218.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+6V"
-			(at 565.73 218.44 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 570.23 218.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 570.23 218.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+6V\""
-			(at 356.87 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "017faf95-6eb1-4970-a027-7a1baeafffce")
-		)
-		(instances
-			(project "WR2-1_PCB"
-				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "#PWR0173")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 570.23 220.98 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "dda1f1b0-b55e-41fb-b97d-fb26fb425109")
-		(property "Reference" "#PWR0174"
-			(at 570.23 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 565.73 220.98 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 570.23 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 570.23 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 53.34 207.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a2aab320-0a2e-4577-9812-2327a1bdddf7")
-		)
-		(instances
-			(project "WR2-1_PCB"
-				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "#PWR0174")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VDD")
-		(at 570.23 223.52 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "062c79c6-a059-4b1d-add9-0c70cc088a9f")
-		(property "Reference" "#PWR0175"
-			(at 570.23 223.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VDDUSB"
-			(at 565.73 223.52 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 570.23 223.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 570.23 223.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VDD\""
-			(at 48.26 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "02692f54-66e1-4e3c-a368-62ef69b089a6")
-		)
-		(instances
-			(project "WR2-1_PCB"
-				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "#PWR0175")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 570.23 226.06 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "31d20d15-36dc-4325-8d16-10b53b047a63")
-		(property "Reference" "#PWR0176"
-			(at 570.23 226.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 565.73 226.06 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 570.23 226.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 570.23 226.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 53.34 207.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "760fc42f-07f7-46ae-b118-6714f0ffaf57")
-		)
-		(instances
-			(project "WR2-1_PCB"
-				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "#PWR0176")
+					(reference "C415")
 					(unit 1)
 				)
 			)
