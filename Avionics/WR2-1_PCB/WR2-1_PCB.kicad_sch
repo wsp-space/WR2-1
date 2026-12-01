@@ -44465,7 +44465,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7d35a8dc-410d-420e-bdf1-9d83f21180c3")
-		(property "Reference" "C302"
+		(property "Reference" "C303"
 			(at 416.814 319.532 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44562,7 +44562,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C302")
+					(reference "C303")
 					(unit 1)
 				)
 			)
@@ -54808,7 +54808,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ce5b22ec-bb8b-41bc-bc8d-aeddc35d8e22")
-		(property "Reference" "C303"
+		(property "Reference" "C301"
 			(at 408.94 319.532 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54905,7 +54905,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C303")
+					(reference "C301")
 					(unit 1)
 				)
 			)
@@ -60426,7 +60426,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f7b69070-5d05-4431-a74a-0f3a5474080f")
-		(property "Reference" "C301"
+		(property "Reference" "C302"
 			(at 412.75 319.532 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60523,7 +60523,7 @@
 		(instances
 			(project "WR2-1_PCB"
 				(path "/0cd90656-fc87-4255-9785-45f122d1f505"
-					(reference "C301")
+					(reference "C302")
 					(unit 1)
 				)
 			)

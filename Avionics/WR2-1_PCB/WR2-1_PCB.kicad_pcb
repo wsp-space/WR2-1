@@ -10480,7 +10480,7 @@
 		(at 375.656854 170.656854 -45)
 		(descr "Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C301"
+		(property "Reference" "C302"
 			(at 0 -2.300001 135)
 			(layer "F.SilkS")
 			(uuid "24c00587-0038-4a0b-86e3-b9f136d4a79c")
@@ -16589,7 +16589,7 @@
 		(at 370 165 -45)
 		(descr "Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C302"
+		(property "Reference" "C303"
 			(at 0 -2.300001 135)
 			(layer "F.SilkS")
 			(uuid "fb809a71-24fb-4fe6-95b5-13257c8aba15")
@@ -47258,7 +47258,7 @@
 		(at 381.313708 176.313708 -45)
 		(descr "Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C303"
+		(property "Reference" "C301"
 			(at 0 -2.300001 135)
 			(layer "F.SilkS")
 			(uuid "a9e0fa08-95e8-4439-ba4a-454980c14de1")
@@ -65994,6 +65994,94 @@
 			)
 		)
 	)
+	(via
+		(at 373.6069 168.6069)
+		(size 0.8)
+		(drill 0.4)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "daaf465b-3d32-4335-859e-8dfbcfcb8060")
+	)
+	(via
+		(at 377.7069 172.7069)
+		(size 0.8)
+		(drill 0.4)
+		(layers "F.Cu" "B.Cu")
+		(net "+5V")
+		(uuid "f98ac429-7ce9-43a4-baf4-2cf4e487c3ef")
+	)
+	(segment
+		(start 376.7619 171.7619)
+		(end 377.7069 172.7069)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "+5V")
+		(uuid "9ad50ddc-4414-4bc2-9906-1a98cfd262b8")
+	)
+	(via
+		(at 367.9500 162.9500)
+		(size 0.8)
+		(drill 0.4)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "55ac9c7f-49c8-48f4-a0de-f7dae91c0ff1")
+	)
+	(via
+		(at 372.0500 167.0500)
+		(size 0.8)
+		(drill 0.4)
+		(layers "F.Cu" "B.Cu")
+		(net "+6V")
+		(uuid "30b91e33-9e4a-4d3c-ab0e-ecc27e22add2")
+	)
+	(segment
+		(start 371.1050 166.1050)
+		(end 372.0500 167.0500)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "+6V")
+		(uuid "42eec6f2-cff8-4a67-ae76-af21b8b527c8")
+	)
+	(via
+		(at 379.2637 174.2637)
+		(size 0.8)
+		(drill 0.4)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "a065cde2-e990-45c0-94e6-1d5fa2cad9fa")
+	)
+	(via
+		(at 383.3637 178.3637)
+		(size 0.8)
+		(drill 0.4)
+		(layers "F.Cu" "B.Cu")
+		(net "+3.3V")
+		(uuid "0a855cab-6102-40c9-bd14-f0380a9b7d18")
+	)
+	(segment
+		(start 382.4187 177.4187)
+		(end 383.3637 178.3637)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "+3.3V")
+		(uuid "2a573c7a-3413-4005-a12f-3e7c86d4bc7a")
+	)
+	(segment
+		(start 383.3637 178.3637)
+		(end 383.3637 166.8637)
+		(width 0.5)
+		(layer "In1.Cu")
+		(net "+3.3V")
+		(uuid "237b6d00-dd5f-44db-bb62-1583bf8f4335")
+	)
+	(segment
+		(start 372.0500 167.0500)
+		(end 372.0500 159.5000)
+		(width 0.5)
+		(layer "In1.Cu")
+		(net "+6V")
+		(uuid "188885bd-9578-4e79-9e94-631973e07812")
+	)
 	(segment
 		(start 129.04 171.36)
 		(end 127.24 169.56)
@@ -66035,14 +66123,7 @@
 		(net "GND")
 		(uuid "0408dd6c-2fcf-4595-93eb-2fc0ad6b8df1")
 	)
-	(via
-		(at 374.552 169.552)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "GND")
-		(uuid "0913dd14-a447-41de-b0ae-c9614ec4709e")
-	)
+	
 	(via
 		(at 128.15 170.46)
 		(size 1.2)
@@ -66106,14 +66187,7 @@
 		(net "GND")
 		(uuid "4c4655d4-1d22-4a80-b768-1504949de537")
 	)
-	(via
-		(at 380.208854 175.208854)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "GND")
-		(uuid "52ba0986-e589-4216-b4f9-722357293eb3")
-	)
+	
 	(via
 		(at 132.94 163.1)
 		(size 1.2)
@@ -66141,14 +66215,7 @@
 		(net "GND")
 		(uuid "6d385bf3-3968-45d6-bbdb-87a42b99fde1")
 	)
-	(via
-		(at 368.895146 163.895146)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "GND")
-		(uuid "7332b4d6-1d56-4d1d-a021-d37b2acbb0f0")
-	)
+	
 	(via
 		(at 166.2856 158.0658)
 		(size 1.2)
@@ -66454,22 +66521,8 @@
 		(net "GND")
 		(uuid "ecac3961-3ce3-4057-86e4-2249a50413d9")
 	)
-	(segment
-		(start 386.35 179.15)
-		(end 386.55 178.95)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "+3.3V")
-		(uuid "0fff8e77-16f7-488d-967d-b9a6d62ec7f4")
-	)
-	(segment
-		(start 382.418562 177.418562)
-		(end 384.15 179.15)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "+3.3V")
-		(uuid "15234b23-c9c1-4d01-97ba-b5d1151e1c0f")
-	)
+	
+	
 	(segment
 		(start 153.2992 115.5894)
 		(end 155.3894 115.5894)
@@ -66478,14 +66531,7 @@
 		(net "+3.3V")
 		(uuid "23d2a0b0-5c5d-493b-af24-0358d36cc9d4")
 	)
-	(segment
-		(start 384.15 179.15)
-		(end 386.35 179.15)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "+3.3V")
-		(uuid "56c6c96f-a118-402a-93b4-97722321183b")
-	)
+	
 	(segment
 		(start 155.3894 115.5894)
 		(end 157.8686 118.0686)
@@ -66502,14 +66548,7 @@
 		(net "+3.3V")
 		(uuid "cad78617-549b-4537-abda-b73df584d77a")
 	)
-	(via
-		(at 386.55 178.95)
-		(size 0.8)
-		(drill 0.4)
-		(layers "F.Cu" "B.Cu")
-		(net "+3.3V")
-		(uuid "348e7581-0474-4988-acaa-04e07d5b5097")
-	)
+	
 	(via
 		(at 157.8686 118.0686)
 		(size 0.8)
@@ -66630,14 +66669,7 @@
 		(net "+3.3V")
 		(uuid "398208f6-b1d2-40c1-9d61-5d5e093731db")
 	)
-	(segment
-		(start 386.7 178.95)
-		(end 388.35 177.3)
-		(width 0.5)
-		(layer "In1.Cu")
-		(net "+3.3V")
-		(uuid "5ed08ad7-a72b-43e9-b2bc-446569417ef4")
-	)
+	
 	(segment
 		(start 359.05 142.55)
 		(end 359.05 135.5)
@@ -66654,24 +66686,10 @@
 		(net "+3.3V")
 		(uuid "7ffbf0a2-b0e0-4e5f-ab9e-7c3241eaab7d")
 	)
+	
+	
 	(segment
-		(start 388.35 177.3)
-		(end 388.35 171.85)
-		(width 0.5)
-		(layer "In1.Cu")
-		(net "+3.3V")
-		(uuid "91eed315-019e-446d-930b-5e100da6b7a4")
-	)
-	(segment
-		(start 386.55 178.95)
-		(end 386.7 178.95)
-		(width 0.5)
-		(layer "In1.Cu")
-		(net "+3.3V")
-		(uuid "cbde9a6b-b30c-4be9-9dae-d5335a84b92d")
-	)
-	(segment
-		(start 388.35 171.85)
+		(start 383.3637 166.8637)
 		(end 359.05 142.55)
 		(width 0.5)
 		(layer "In1.Cu")
@@ -66814,22 +66832,8 @@
 		(net "Net-(J101-Pin_2)")
 		(uuid "c8554e25-f0b3-4635-94b7-d346b617b60e")
 	)
-	(segment
-		(start 371.104854 166.104854)
-		(end 372.35 167.35)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "+6V")
-		(uuid "423dcd23-80a9-4804-bb47-ae510839f3a3")
-	)
-	(segment
-		(start 373.7 167.35)
-		(end 373.85 167.2)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "+6V")
-		(uuid "55046019-19b4-4e8d-94c3-e6c1a2a8990e")
-	)
+	
+	
 	(segment
 		(start 357.010729 180.189129)
 		(end 371.095004 166.104854)
@@ -66846,22 +66850,8 @@
 		(net "+6V")
 		(uuid "79b8526e-eeae-43ab-88fb-cb31c10e1bd1")
 	)
-	(segment
-		(start 372.35 167.35)
-		(end 373.7 167.35)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "+6V")
-		(uuid "86f7e5ce-1b90-4032-8f51-4fe0364ac748")
-	)
-	(via
-		(at 373.85 167.2)
-		(size 0.8)
-		(drill 0.4)
-		(layers "F.Cu" "B.Cu")
-		(net "+6V")
-		(uuid "22c5a744-b448-4752-90ab-e1c806f35374")
-	)
+	
+	
 	(via
 		(at 178.8361 138.3106)
 		(size 0.8)
@@ -66934,14 +66924,7 @@
 		(net "+6V")
 		(uuid "3129d816-f2c3-43a2-b363-840f3f9a9607")
 	)
-	(segment
-		(start 374.6 166.45)
-		(end 374.6 162.05)
-		(width 0.5)
-		(layer "In1.Cu")
-		(net "+6V")
-		(uuid "3e245d3a-f473-44c7-9dd9-dab8762a5011")
-	)
+	
 	(segment
 		(start 359.6 122.35)
 		(end 359.25 122)
@@ -66966,16 +66949,9 @@
 		(net "+6V")
 		(uuid "73b7df9e-0d9b-4551-9afd-057459fb34e8")
 	)
+	
 	(segment
-		(start 373.85 167.2)
-		(end 374.6 166.45)
-		(width 0.5)
-		(layer "In1.Cu")
-		(net "+6V")
-		(uuid "9774b62b-ee5f-455c-9fd1-892fad9a4cb3")
-	)
-	(segment
-		(start 374.6 162.05)
+		(start 372.05 159.5)
 		(end 354.05 141.5)
 		(width 0.5)
 		(layer "In1.Cu")
@@ -67014,14 +66990,7 @@
 		(net "+5V")
 		(uuid "3df646fd-1490-4b88-b086-d48b05d94f0f")
 	)
-	(via
-		(at 376.761708 171.761708)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "+5V")
-		(uuid "600c38b8-73ec-44ab-8c86-896a41748a1a")
-	)
+	
 	(via
 		(at 166.695146 125.1)
 		(size 0.8)

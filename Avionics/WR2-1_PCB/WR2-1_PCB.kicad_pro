@@ -76,7 +76,180 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "unconnected_items|231410443|125411157|343832ed-681c-4677-b09c-44da844e9934|a7614fa0-11e5-449b-957f-ada034b01c5c",
+          "基板またぎ 2F-1F（KiKitで分割後は消える）"
+        ],
+        [
+          "unconnected_items|308589557|125411157|ca05d708-ba66-4252-97ca-e7717c01d768|6bdb0f18-cc6d-43a4-a835-a33c8bfba6a9",
+          "基板またぎ 2F-3F（KiKitで分割後は消える）"
+        ],
+        [
+          "unconnected_items|311805373|171688222|0c63101f-7834-4709-bfa3-b0d785f38072|6bdb0f18-cc6d-43a4-a835-a33c8bfba6a9",
+          "基板またぎ 2F-3F（KiKitで分割後は消える）"
+        ],
+        [
+          "unconnected_items|336600000|85250000|6bdb0f18-cc6d-43a4-a835-a33c8bfba6a9|5b30cc4e-bdb6-4711-a6a0-db9b25a796b0",
+          "基板またぎ 3F-4F（KiKitで分割後は消える）"
+        ],
+        [
+          "unconnected_items|171788700|108610300|379c5d4c-7333-4122-851f-f9ccf921d32b|d5eb4103-12f4-4441-b186-575c82acac85",
+          "基板またぎ 1F-2F（KiKitで分割後は消える）"
+        ],
+        [
+          "unconnected_items|311389700|128211300|37cfa78a-e7e9-42ac-94c4-40f6dbd712f2|77b7ae96-f3e5-47a6-868f-396c1d7641d6",
+          "基板またぎ 2F-3F（KiKitで分割後は消える）"
+        ],
+        [
+          "unconnected_items|315010000|243700000|f1844e80-0285-427e-8292-516cb5844045|602610ee-1ffa-41e3-bf18-45ce2f2c2752",
+          "基板またぎ 2F-3F（KiKitで分割後は消える）"
+        ],
+        [
+          "unconnected_items|468610300|171788700|3301ce50-1ef2-4f20-a485-cf000ee38817|237b6d00-dd5f-44db-bb62-1583bf8f4335",
+          "基板またぎ 4F-3F（KiKitで分割後は消える）"
+        ],
+        [
+          "unconnected_items|239810871|117010729|9006cc23-4a39-4eae-b60d-e6d73c4a5864|72ce9a44-6824-4ae0-a143-2ebd5b585169",
+          "基板またぎ 2F-1F（KiKitで分割後は消える）"
+        ],
+        [
+          "unconnected_items|300189129|117010729|b1cad85f-3d0c-49cf-8b2a-363f507d68ef|4e84d3f7-0ad6-437c-88fc-8b07f54f88cb",
+          "基板またぎ 2F-3F（KiKitで分割後は消える）"
+        ],
+        [
+          "unconnected_items|357010729|180189129|aa964f0a-c7b9-4b9d-8ffd-e63aa72775d9|fff830f6-1eb0-4177-a395-e64bebc84f83",
+          "基板またぎ 3F-2F（KiKitで分割後は消える）"
+        ],
+        [
+          "unconnected_items|371105000|166105000|42eec6f2-cff8-4a67-ae76-af21b8b527c8|2020284a-d69b-49b4-af5d-eed5bcf99442",
+          "基板またぎ 3F-4F（KiKitで分割後は消える）"
+        ],
+        [
+          "unconnected_items|166695146|124904426|745bf35f-7ea9-4d67-bef1-fc7284e0c15e|a5021423-717d-4fb4-9142-3269c0936414",
+          "基板またぎ 1F-2F（KiKitで分割後は消える）"
+        ],
+        [
+          "unconnected_items|283642500|230350000|7de1711d-ffbd-4125-b629-1dc4577f3670|83282737-058f-4482-85bc-cc16de578a58",
+          "基板またぎ 2F-3F（KiKitで分割後は消える）"
+        ],
+        [
+          "unconnected_items|362611014|114210586|68a15d95-ab32-4827-a19c-93d21ceea747|8fe6f3cc-32da-4177-8013-6ee5f46be57c",
+          "基板またぎ 3F-2F（KiKitで分割後は消える）"
+        ],
+        [
+          "unconnected_items|401356149|180865251|3620465a-5759-4e0a-abfb-8bbf8d536b46|4cad34d8-951b-407c-b08e-edb70809ebc6",
+          "基板またぎ 3F-4F（KiKitで分割後は消える）"
+        ],
+        [
+          "unconnected_items|245411157|111410443|5fd22745-e1cc-4d14-8db7-78a6a0ddbc90|94212be6-c791-4f55-9c28-79b247361769",
+          "基板またぎ 2F-1F（KiKitで分割後は消える）"
+        ],
+        [
+          "unconnected_items|352650000|126650714|4b1111ce-eebe-41ce-9bbb-440edf1a7739|708e1cfe-9020-4cea-abf5-92213460bb5f",
+          "基板またぎ 3F-2F（KiKitで分割後は消える）"
+        ],
+        [
+          "unconnected_items|485411157|188589557|510f446d-1184-491b-99f2-dfb25992672b|b68d538e-758c-4948-971e-073ec398f8d4",
+          "基板またぎ 4F-3F（KiKitで分割後は消える）"
+        ],
+        [
+          "unconnected_items|348610300|128211300|ffe4d09a-960c-4280-8c29-830c315c1678|ca05d708-ba66-4252-97ca-e7717c01d768",
+          "基板またぎ 3F-2F（KiKitで分割後は消える）"
+        ],
+        [
+          "unconnected_items|348610300|171788700|71adfc8b-8f72-4ad4-ad7d-edb5636d17fe|0c63101f-7834-4709-bfa3-b0d785f38072",
+          "基板またぎ 3F-2F（KiKitで分割後は消える）"
+        ],
+        [
+          "unconnected_items|234210586|122611014|a5021423-717d-4fb4-9142-3269c0936414|745bf35f-7ea9-4d67-bef1-fc7284e0c15e",
+          "基板またぎ 2F-1F（KiKitで分割後は消える）"
+        ],
+        [
+          "unconnected_items|305789414|122611014|8fe6f3cc-32da-4177-8013-6ee5f46be57c|bd2bb942-7efe-45f3-abd9-4466395835c2",
+          "基板またぎ 2F-3F（KiKitで分割後は消える）"
+        ],
+        [
+          "unconnected_items|372050000|167050000|188885bd-9578-4e79-9e94-631973e07812|2020284a-d69b-49b4-af5d-eed5bcf99442",
+          "基板またぎ 3F-4F（KiKitで分割後は消える）"
+        ],
+        [
+          "unconnected_items|351410443|125411157|7d9a1118-2de8-411a-87c3-af97c742c9fc|708e1cfe-9020-4cea-abf5-92213460bb5f",
+          "基板またぎ 3F-2F（KiKitで分割後は消える）"
+        ],
+        [
+          "unconnected_items|485411157|188589557|510f446d-1184-491b-99f2-dfb25992672b|93ecd591-fa6f-4e8d-baa3-087331afd472",
+          "基板またぎ 4F-3F（KiKitで分割後は消える）"
+        ],
+        [
+          "unconnected_items|231410443|125411157|a7614fa0-11e5-449b-957f-ada034b01c5c|343832ed-681c-4677-b09c-44da844e9934",
+          "基板またぎ 2F-1F（KiKitで分割後は消える）"
+        ],
+        [
+          "unconnected_items|92510000|90680000|343832ed-681c-4677-b09c-44da844e9934|a7614fa0-11e5-449b-957f-ada034b01c5c",
+          "基板またぎ 2F-1F（KiKitで分割後は消える）"
+        ],
+        [
+          "unconnected_items|92510000|90680000|a7614fa0-11e5-449b-957f-ada034b01c5c|343832ed-681c-4677-b09c-44da844e9934",
+          "基板またぎ 2F-1F（KiKitで分割後は消える）"
+        ],
+        [
+          "unconnected_items|336600000|85250000|5b30cc4e-bdb6-4711-a6a0-db9b25a796b0|6bdb0f18-cc6d-43a4-a835-a33c8bfba6a9",
+          "基板またぎ 3F-4F（KiKitで分割後は消える）"
+        ],
+        [
+          "unconnected_items|471410443|174588843|6bdb0f18-cc6d-43a4-a835-a33c8bfba6a9|5b30cc4e-bdb6-4711-a6a0-db9b25a796b0",
+          "基板またぎ 3F-4F（KiKitで分割後は消える）"
+        ],
+        [
+          "unconnected_items|471410443|174588843|5b30cc4e-bdb6-4711-a6a0-db9b25a796b0|6bdb0f18-cc6d-43a4-a835-a33c8bfba6a9",
+          "基板またぎ 3F-4F（KiKitで分割後は消える）"
+        ],
+        [
+          "unconnected_items|372050000|167050000|2020284a-d69b-49b4-af5d-eed5bcf99442|188885bd-9578-4e79-9e94-631973e07812",
+          "基板またぎ 3F-4F（KiKitで分割後は消える）"
+        ],
+        [
+          "unconnected_items|479810871|182989271|188885bd-9578-4e79-9e94-631973e07812|2020284a-d69b-49b4-af5d-eed5bcf99442",
+          "基板またぎ 3F-4F（KiKitで分割後は消える）"
+        ],
+        [
+          "unconnected_items|479810871|182989271|2020284a-d69b-49b4-af5d-eed5bcf99442|188885bd-9578-4e79-9e94-631973e07812",
+          "基板またぎ 3F-4F（KiKitで分割後は消える）"
+        ],
+        [
+          "unconnected_items|166695146|124904426|a5021423-717d-4fb4-9142-3269c0936414|745bf35f-7ea9-4d67-bef1-fc7284e0c15e",
+          "基板またぎ 1F-2F（KiKitで分割後は消える）"
+        ],
+        [
+          "unconnected_items|234210586|122611014|745bf35f-7ea9-4d67-bef1-fc7284e0c15e|a5021423-717d-4fb4-9142-3269c0936414",
+          "基板またぎ 1F-2F（KiKitで分割後は消える）"
+        ],
+        [
+          "unconnected_items|351410443|125411157|708e1cfe-9020-4cea-abf5-92213460bb5f|7d9a1118-2de8-411a-87c3-af97c742c9fc",
+          "基板またぎ 3F-2F（KiKitで分割後は消える）"
+        ],
+        [
+          "unconnected_items|294588843|111410443|7d9a1118-2de8-411a-87c3-af97c742c9fc|708e1cfe-9020-4cea-abf5-92213460bb5f",
+          "基板またぎ 3F-2F（KiKitで分割後は消える）"
+        ],
+        [
+          "unconnected_items|294588843|111410443|708e1cfe-9020-4cea-abf5-92213460bb5f|7d9a1118-2de8-411a-87c3-af97c742c9fc",
+          "基板またぎ 3F-2F（KiKitで分割後は消える）"
+        ],
+        [
+          "unconnected_items|485411157|188589557|93ecd591-fa6f-4e8d-baa3-087331afd472|510f446d-1184-491b-99f2-dfb25992672b",
+          "基板またぎ 4F-3F（KiKitで分割後は消える）"
+        ],
+        [
+          "unconnected_items|364900000|158500000|510f446d-1184-491b-99f2-dfb25992672b|93ecd591-fa6f-4e8d-baa3-087331afd472",
+          "基板またぎ 4F-3F（KiKitで分割後は消える）"
+        ],
+        [
+          "unconnected_items|364900000|158500000|93ecd591-fa6f-4e8d-baa3-087331afd472|510f446d-1184-491b-99f2-dfb25992672b",
+          "基板またぎ 4F-3F（KiKitで分割後は消える）"
+        ]
+      ],
       "meta": {
         "version": 2
       },
