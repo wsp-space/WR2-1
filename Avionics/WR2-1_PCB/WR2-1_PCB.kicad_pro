@@ -78,80 +78,84 @@
       ],
       "drc_exclusions": [
         [
-          "unconnected_items|231410443|125411157|F.Cu|4|343832ed-681c-4677-b09c-44da844e9934|4283ebf2-f4d4-487f-979d-0e8170cc2188",
-          "基板またぎ 2F-1F（KiKitで分割後は消える）"
+          "hole_clearance|538121591|117565057|af9cec18-ca2a-497d-88de-86ec17e405f1|c201fda1-26ba-4a1d-aa6b-59326d967ec5",
+          ""
         ],
         [
-          "unconnected_items|231410443|125411157|F.Cu|4|343832ed-681c-4677-b09c-44da844e9934|a7614fa0-11e5-449b-957f-ada034b01c5c",
-          "基板またぎ 2F-1F（KiKitで分割後は消える）"
+          "hole_clearance|538121591|117565057|b8a25f3a-2975-405c-92ac-1d089c55ecfc|c201fda1-26ba-4a1d-aa6b-59326d967ec5",
+          ""
         ],
         [
-          "unconnected_items|239810871|117010729|F.Cu|4|9006cc23-4a39-4eae-b60d-e6d73c4a5864|02c79eb4-f718-4f80-988b-2f62c8db9ee1",
-          "基板またぎ 2F-1F（KiKitで分割後は消える）"
+          "hole_clearance|542434943|121878409|49c1ecef-5f78-490c-83f5-63085273f2ee|aa8421db-2aff-4336-a582-33fcfe0b4c85",
+          ""
         ],
         [
-          "unconnected_items|245411157|111410443|F.Cu|4|5fd22745-e1cc-4d14-8db7-78a6a0ddbc90|94212be6-c791-4f55-9c28-79b247361769",
-          "基板またぎ 2F-1F（KiKitで分割後は消える）"
+          "hole_clearance|542434943|121878409|d4eb3a68-0d29-47e8-8f45-fc861857a300|aa8421db-2aff-4336-a582-33fcfe0b4c85",
+          ""
         ],
         [
-          "unconnected_items|294588843|111410443|F.Cu|4|708e1cfe-9020-4cea-abf5-92213460bb5f|4b1111ce-eebe-41ce-9bbb-440edf1a7739",
-          "基板またぎ 3F-2F（KiKitで分割後は消える）"
+          "lib_footprint_mismatch|535200000|145400000|01a86a5f-9066-4721-9f95-54e9ef997fcd|00000000-0000-0000-0000-000000000000",
+          ""
         ],
         [
-          "unconnected_items|294588843|111410443|F.Cu|4|708e1cfe-9020-4cea-abf5-92213460bb5f|5fd22745-e1cc-4d14-8db7-78a6a0ddbc90",
-          "基板またぎ 3F-2F（KiKitで分割後は消える）"
+          "unconnected_items|171788700|108610300|F.Cu|4|1cc21288-0f59-460e-aa84-bc0335df5c3e|d5eb4103-12f4-4441-b186-575c82acac85",
+          ""
         ],
         [
-          "unconnected_items|300189129|117010729|F.Cu|4|b1cad85f-3d0c-49cf-8b2a-363f507d68ef|9006cc23-4a39-4eae-b60d-e6d73c4a5864",
-          "基板またぎ 2F-3F（KiKitで分割後は消える）"
+          "unconnected_items|177388986|114210586|F.Cu|4|d368d2c5-0831-4c14-8f91-da4b60c7fdc3|a5021423-717d-4fb4-9142-3269c0936414",
+          ""
         ],
         [
-          "unconnected_items|305789414|122611014|F.Cu|4|8fe6f3cc-32da-4177-8013-6ee5f46be57c|a5021423-717d-4fb4-9142-3269c0936414",
-          "基板またぎ 2F-3F（KiKitで分割後は消える）"
+          "unconnected_items|188589557|125411157|F.Cu|4|94212be6-c791-4f55-9c28-79b247361769|5fd22745-e1cc-4d14-8db7-78a6a0ddbc90",
+          ""
         ],
         [
-          "unconnected_items|308589557|125411157|F.Cu|4|ca05d708-ba66-4252-97ca-e7717c01d768|6bdb0f18-cc6d-43a4-a835-a33c8bfba6a9",
-          "基板またぎ 2F-3F（KiKitで分割後は消える）"
+          "unconnected_items|232174086|167590381|F.Cu|4|103b4c84-288f-4fe3-84e7-a4c54ab3d8de|a7614fa0-11e5-449b-957f-ada034b01c5c",
+          ""
         ],
         [
-          "unconnected_items|311805373|171688222|F.Cu|4|0c63101f-7834-4709-bfa3-b0d785f38072|8206a104-1c48-49c9-a350-906d11181394",
-          "基板またぎ 2F-3F（KiKitで分割後は消える）"
+          "unconnected_items|239810871|117010729|F.Cu|4|edb3f909-b1b7-44d3-b180-710ac5a9d47a|72ce9a44-6824-4ae0-a143-2ebd5b585169",
+          ""
         ],
         [
-          "unconnected_items|315010000|243700000|F.Cu|4|f1844e80-0285-427e-8292-516cb5844045|602610ee-1ffa-41e3-bf18-45ce2f2c2752",
-          "基板またぎ 2F-3F（KiKitで分割後は消える）"
+          "unconnected_items|300189129|117010729|F.Cu|4|d2d1ee77-0b4f-4040-8f4b-0bdfa6d089cd|4e84d3f7-0ad6-437c-88fc-8b07f54f88cb",
+          ""
         ],
         [
-          "unconnected_items|348610300|171788700|F.Cu|4|71adfc8b-8f72-4ad4-ad7d-edb5636d17fe|0c63101f-7834-4709-bfa3-b0d785f38072",
-          "基板またぎ 3F-2F（KiKitで分割後は消える）"
+          "unconnected_items|305789414|122611014|F.Cu|4|8fe6f3cc-32da-4177-8013-6ee5f46be57c|68a15d95-ab32-4827-a19c-93d21ceea747",
+          ""
         ],
         [
-          "unconnected_items|357010729|180189129|F.Cu|4|6c6cb497-b2d8-4761-8c06-aa9e35c660ed|fff830f6-1eb0-4177-a395-e64bebc84f83",
-          "基板またぎ 3F-2F（KiKitで分割後は消える）"
+          "unconnected_items|340505368|150692474|F.Cu|4|6bdb0f18-cc6d-43a4-a835-a33c8bfba6a9|f0accb5c-9ead-4e3d-af92-159681c20e86",
+          ""
         ],
         [
-          "unconnected_items|362611014|114210586|F.Cu|4|68a15d95-ab32-4827-a19c-93d21ceea747|8fe6f3cc-32da-4177-8013-6ee5f46be57c",
-          "基板またぎ 3F-2F（KiKitで分割後は消える）"
+          "unconnected_items|351410443|125411157|F.Cu|4|7d9a1118-2de8-411a-87c3-af97c742c9fc|b1d91c90-9a8f-4cad-84ea-e7b9b8b49d0a",
+          ""
         ],
         [
-          "unconnected_items|372050000|167050000|F.Cu|4|188885bd-9578-4e79-9e94-631973e07812|4cacd745-7eb9-4365-819a-7f4537161e16",
-          "基板またぎ 3F-4F（KiKitで分割後は消える）"
-        ],
-        [
-          "unconnected_items|372050000|167050000|F.Cu|4|42eec6f2-cff8-4a67-ae76-af21b8b527c8|cac9d1cb-3a5e-4625-8097-04eb8386c073",
-          "基板またぎ 3F-4F（KiKitで分割後は消える）"
+          "unconnected_items|359050000|135500000|F.Cu|4|7ffbf0a2-b0e0-4e5f-ab9e-7c3241eaab7d|37cfa78a-e7e9-42ac-94c4-40f6dbd712f2",
+          ""
         ],
         [
           "unconnected_items|383363700|166863700|F.Cu|4|f2c23510-04f8-4629-9e7f-e599cb0d0359|3301ce50-1ef2-4f20-a485-cf000ee38817",
-          "基板またぎ 3F-4F（KiKitで分割後は消える）"
+          ""
         ],
         [
-          "unconnected_items|401356149|180865251|F.Cu|4|3620465a-5759-4e0a-abfb-8bbf8d536b46|d8d86df5-7a11-4e01-bf13-d924ea2d4699",
-          "基板またぎ 3F-4F（KiKitで分割後は消える）"
+          "unconnected_items|460505368|149865174|F.Cu|4|604312d8-dd26-4074-8f4f-71b014615110|6bdb0f18-cc6d-43a4-a835-a33c8bfba6a9",
+          ""
         ],
         [
-          "unconnected_items|484087500|153765914|F.Cu|4|ad0fb8af-ad1d-4526-a2a6-ef5e7fbfa9b9|93ecd591-fa6f-4e8d-baa3-087331afd472",
-          "基板またぎ 3F-4F（KiKitで分割後は消える）"
+          "unconnected_items|466349767|171503647|F.Cu|4|ad0fb8af-ad1d-4526-a2a6-ef5e7fbfa9b9|93ecd591-fa6f-4e8d-baa3-087331afd472",
+          ""
+        ],
+        [
+          "unconnected_items|468700000|165400000|F.Cu|4|6ac1588d-ae3c-4631-91d3-c06c67e54782|3620465a-5759-4e0a-abfb-8bbf8d536b46",
+          ""
+        ],
+        [
+          "unconnected_items|479810871|182819129|F.Cu|4|cac9d1cb-3a5e-4625-8097-04eb8386c073|42eec6f2-cff8-4a67-ae76-af21b8b527c8",
+          ""
         ]
       ],
       "meta": {
@@ -255,6 +259,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -266,6 +271,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -277,6 +283,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -368,7 +375,20 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "pin_to_pin|1409700|1397000|7e840dfc-303f-4027-ab1f-b49a296fd441|c0fd4b4e-37e4-40e9-8cac-8c87125c5ce9|/0cd90656-fc87-4255-9785-45f122d1f505|/0cd90656-fc87-4255-9785-45f122d1f505|/0cd90656-fc87-4255-9785-45f122d1f505",
+        ""
+      ],
+      [
+        "pin_to_pin|1435100|2120900|2eead690-02d2-4aef-aa6a-653bc9a0f613|835f51ac-db96-4619-b19f-40a7b8cfb15c|/0cd90656-fc87-4255-9785-45f122d1f505|/0cd90656-fc87-4255-9785-45f122d1f505|/0cd90656-fc87-4255-9785-45f122d1f505",
+        ""
+      ],
+      [
+        "pin_to_pin|2260600|520700|aadb8c09-d31c-480a-bf8c-34da062db1d3|d05c422e-d316-46b7-aa63-ef1fef1b426c|/0cd90656-fc87-4255-9785-45f122d1f505|/0cd90656-fc87-4255-9785-45f122d1f505|/0cd90656-fc87-4255-9785-45f122d1f505",
+        ""
+      ]
+    ],
     "meta": {
       "version": 0
     },
@@ -671,8 +691,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
-    "netclass_assignments": null,
+    "net_colors": {},
+    "netclass_assignments": {},
     "netclass_patterns": [
       {
         "netclass": "Power",
