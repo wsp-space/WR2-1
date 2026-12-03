@@ -54475,6 +54475,7 @@
 		(lib_name "C_Small_5")
 		(lib_id "Device:C_Small")
 		(at 62.23 342.9 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -54482,10 +54483,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "c5df0b2c-f475-465e-a0d8-09a6e161649d")
 		(property "Reference" "C402"
-			(at 64.77 341.6362 0)
+			(at 59.69 341.6362 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -54496,7 +54496,7 @@
 			)
 		)
 		(property "Value" "0.1μF"
-			(at 64.77 344.1762 0)
+			(at 59.69 344.1762 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -62646,7 +62646,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Crystal:Crystal_SMD_HC49-SD_HandSoldering"
+		(property "Footprint" "Crystal:Crystal_SMD_Abracon_ABM3-2Pin_5.0x3.2mm_HandSoldering"
 			(at 492.76 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -62690,7 +62690,7 @@
 				)
 			)
 		)
-		(property "MPN" "ECS-120-18-5PLX-GN-TR"
+		(property "MPN" "ABM3-12.000MHZ-D2Y-T"
 			(at 492.76 142.24 90)
 			(hide yes)
 			(show_name no)
@@ -62701,7 +62701,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "ECS"
+		(property "Manufacturer" "Abracon"
 			(at 492.76 142.24 90)
 			(hide yes)
 			(show_name no)
