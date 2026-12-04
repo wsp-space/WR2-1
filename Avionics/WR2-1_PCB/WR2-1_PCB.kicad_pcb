@@ -25261,7 +25261,7 @@
 				(xyz 0 0 0)
 			)
 		)
-		(model "${WSP_KICAD_LIB}/3dmodels/WSP_RaspberryPi.3dshapes/RaspberryPi_Zero2W_FaceUp_Simplified.wrl"
+		(model "${WSP_KICAD_LIB}/3dmodels/WSP_RaspberryPi.3dshapes/RaspberryPi_Zero2W_FaceUp_PinHeader.step"
 			(offset
 				(xyz 0 0 0)
 			)
